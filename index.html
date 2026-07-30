@@ -1020,16 +1020,53 @@ const DATA = {
     {title:"Business address conflict", detail:"FAQ page lists Orange County, CA; footer/policy pages list Sacramento, CA. Must resolve to one verified address before any citation or directory submissions."},
     {title:"Warranty terms undefined", detail:"The site references a manufacturer's warranty but doesn't publish a duration or coverage terms anywhere — needed before the warranty FAQ can go live."}
   ],
-  dataRoadmap:[
-    {title:"GA4 — Landing Page Detail", note:"Bounce rate, engagement time, and session quality per page will populate once a GA4 landing page export is shared.", needs:"GA4 landing page export"},
-    {title:"Monthly Revenue Breakdown", note:"Shopify channel data covers Apr 28–Jul 27 in aggregate. A monthly split of organic revenue will unlock the revenue trend chart.", needs:"Monthly Shopify export"},
-    {title:"Competitor Keyword Gap", note:"Side-by-side keyword gap vs bimmertrend.com and yourcarbonsource.com (top competitors) will populate once a SEMrush Keyword Gap export is shared.", needs:"SEMrush Keyword Gap export"},
-    {title:"Backlink Growth Trend", note:"Month-by-month referring domain growth chart will populate once SEMrush Backlink Analytics historical export is provided.", needs:"SEMrush Backlink Analytics export"},
-    {title:"Authority Score History", note:"Authority score trend line will populate once monthly Domain Overview exports are added — currently shows flat at 8.", needs:"Monthly Domain Overview exports"},
-    {title:"GSC Click-Position Histogram", note:"Full query-level data beyond top-1000 queries will populate with a full GSC data export or API connection.", needs:"Full GSC export / API"}
-  ]
-};
-
+dataRoadmap: [
+  {
+    title: "Top Organic Landing Pages",
+    note: "Displays top-performing landing pages with users, sessions, engagement rate, average engagement time and views from the uploaded GA4 Pages & Screens export.",
+    needs: "✅ Available"
+  },
+  {
+    title: "Monthly Organic Performance",
+    note: "Shows month-over-month Organic Search performance using uploaded GA4 Channel Performance exports (March–June) together with Google Search Console data.",
+    needs: "✅ Available"
+  },
+  {
+    title: "Keyword Opportunities",
+    note: "Highlights high-impression, low-CTR and ranking opportunity keywords using Google Search Console and the uploaded SEMrush Keyword Gap report.",
+    needs: "✅ Available"
+  },
+  {
+    title: "Country & Device Performance",
+    note: "Displays search performance by country and device including clicks, impressions, CTR and average position.",
+    needs: "✅ Available"
+  },
+  {
+    title: "Monthly Revenue Breakdown",
+    note: "Organic revenue, orders and conversion trends require monthly Shopify Analytics or Shopify Sales exports.",
+    needs: "Monthly Shopify Analytics export"
+  },
+  {
+    title: "Backlink Growth Trend",
+    note: "Month-by-month backlink acquisition, referring domains and lost links require SEMrush Backlink Analytics historical exports.",
+    needs: "SEMrush Backlink Analytics exports"
+  },
+  {
+    title: "Authority Score History",
+    note: "Authority Score trend requires monthly SEMrush Domain Overview exports to visualize SEO authority growth over time.",
+    needs: "Monthly Domain Overview exports"
+  },
+  {
+    title: "Competitor Keyword Gap",
+    note: "The current report compares euroautodesign.com with itself. A real competitor comparison (e.g. rwcarbon.com, IND Distribution, AutoTecknic) is required to generate competitor keyword opportunities.",
+    needs: "SEMrush Keyword Gap with competitor domains"
+  },
+  {
+    title: "Advanced Search Console Analytics",
+    note: "Full query distribution, click-position histogram and keyword segmentation require either a complete GSC export or a direct Google Search Console API connection.",
+    needs: "Full GSC export or API connection"
+  }
+]
 /* ============================================================
    THEME
    ============================================================ */
