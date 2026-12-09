@@ -361,7 +361,7 @@ footer .ft-row b{color:var(--text-soft);}
     <div class="topbar">
       <div>
         <h1>SEO Performance Dashboard</h1>
-        <div class="sub">euroautodesign.com · Shopify · March – October 2026 (Shopify to Nov 30) · Updated Dec 9, 2026</div>
+        <div class="sub">euroautodesign.com · March – November 2026 · Updated Dec 9, 2026</div>
       </div>
       <div class="period-pills" id="periodPills">
         <button class="period-pill" data-m="0">MAR</button>
@@ -371,7 +371,8 @@ footer .ft-row b{color:var(--text-soft);}
         <button class="period-pill" data-m="4">JUL</button>
         <button class="period-pill" data-m="5">AUG</button>
         <button class="period-pill" data-m="6">SEP</button>
-        <button class="period-pill active" data-m="7">OCT</button>
+        <button class="period-pill" data-m="7">OCT</button>
+        <button class="period-pill active" data-m="8">NOV</button>
       </div>
     </div>
 
@@ -400,7 +401,7 @@ footer .ft-row b{color:var(--text-soft);}
     <section id="performance">
       <div class="section-head">
         <div><div class="eyebrow">Organic Performance</div><h2>Traffic &amp; ranking footprint over time</h2>
-        <p>Eight monthly data points (Mar–Oct 2026). Green line = actual GSC clicks (source of truth). Gold dashed = SEMrush estimates. June GSC shows 960 clicks (record high) while SEMrush shows 92 for that month — SEMrush snapshot methodology explains the gap.</p></div>
+        <p>Nine monthly data points (Mar–Nov 2026). Green line = actual GSC clicks (source of truth). Gold dashed = SEMrush estimates. June GSC shows 960 clicks (record high) while SEMrush shows 92 for that month — SEMrush snapshot methodology explains the gap.</p></div>
       </div>
       <div class="grid two-col" style="margin-bottom:16px;">
         <div class="card chart-card">
@@ -449,7 +450,7 @@ footer .ft-row b{color:var(--text-soft);}
         <div><b>Highest-leverage gap: "bmw carbon fiber parts"</b><p>260 monthly search volume, targeted at /collections/bmw, and still not ranking (NR) in any monthly export. No content currently competes for this term — it's the clearest "build new content" opportunity on the site.</p></div>
       </div>
 
-      <b style="font-family:var(--font-display); font-size:14px;">Top traffic-driving keywords — Oct 2026</b>
+      <b style="font-family:var(--font-display); font-size:14px;">Top traffic-driving keywords — Oct 2026 (Semrush)</b>
       <div class="table-wrap" style="margin-top:10px;">
         <table id="trafficKwTable">
           <thead><tr>
@@ -464,8 +465,8 @@ footer .ft-row b{color:var(--text-soft);}
     <!-- ===================== QUICK WINS ===================== -->
     <section id="quickwins">
       <div class="section-head">
-        <div><div class="eyebrow">Quick Wins</div><h2>25 page-one opportunities (position 4–20)</h2>
-        <p>Already ranking on pages 1–2. A focused push — title tag, H1, internal links, schema — moves these into the top 3. Data from June 2026.</p></div>
+        <div><div class="eyebrow">Quick Wins</div><h2>24 page-one opportunities (position 4–20)</h2>
+        <p>Already ranking on pages 1–2. A focused push — title tag, H1, internal links, schema — moves these into the top 3. Live Semrush positions, Dec 9, 2026 (the 24 highest-volume keywords currently ranking 4–20).</p></div>
         <div class="section-tag" id="qwCount"></div>
       </div>
       <div class="table-wrap">
@@ -527,28 +528,19 @@ footer .ft-row b{color:var(--text-soft);}
     <!-- ===================== BACKLINKS ===================== -->
     <section id="backlinks">
       <div class="section-head">
-        <div><div class="eyebrow">Backlinks &amp; Authority</div><h2>20 outreach targets identified — 0 acquired so far</h2>
-        <p>No target has linked back yet, and the five emails sent in July are unanswered. Authority Score is still 8, held down by the spam links Semrush now counts (see the backlink cards below).</p></div>
+        <div><div class="eyebrow">Backlinks &amp; Authority</div><h2>Backlink profile — live Semrush, Dec 8, 2026</h2>
+        <p>Semrush now counts 5.3K backlinks from 3.2K referring domains, against 722 and 224 at the Sep 22 report. The growth is spam, and Authority Score is still 8.</p></div>
       </div>
       <div class="grid kpi-grid" style="grid-template-columns:repeat(4,1fr); margin-bottom:16px;" id="backlinkStats"></div>
       <div class="grid two-col" style="margin-bottom:16px;">
-        <div class="card chart-card">
-          <b style="font-family:var(--font-display); font-size:14px;">Targets by priority tier</b>
-          <canvas id="priorityChart" height="180"></canvas>
+        <div class="card">
+          <b style="font-family:var(--font-display); font-size:14px;">Referring domains by TLD (top 3)</b>
+          <div id="tldBreakdown" style="margin-top:14px; display:flex; flex-direction:column; gap:10px;"></div>
         </div>
         <div class="card">
-          <b style="font-family:var(--font-display); font-size:14px;">Targets by community</b>
+          <b style="font-family:var(--font-display); font-size:14px;">Referring domains by country (top 4)</b>
           <div id="nicheBreakdown" style="margin-top:14px; display:flex; flex-direction:column; gap:10px;"></div>
         </div>
-      </div>
-      <div class="table-wrap">
-        <table id="backlinkTable">
-          <thead><tr>
-            <th data-k="priority">Priority</th><th data-k="domain">Domain</th><th data-k="niche">Community</th>
-            <th data-k="method">Method</th><th class="num" data-k="da">DA Est.</th><th data-k="status">Status</th>
-          </tr></thead>
-          <tbody></tbody>
-        </table>
       </div>
     </section>
 
@@ -565,8 +557,8 @@ footer .ft-row b{color:var(--text-soft);}
     <section id="gsc">
       <div class="section-head">
         <div><div class="eyebrow">Google Search Console</div><h2>Real clicks, impressions &amp; landing pages</h2>
-        <p>Source of truth for actual traffic — Mar 1 to Oct 31, 2026. June remains the best month on record (960 clicks); clicks have eased since (Aug 922, Sep 877, Oct 825) while impressions fell 24% from August to October. Queries, pages, devices, countries and search appearance below are October 2026 only.</p></div>
-        <div class="section-tag">Mar 1 – Oct 31, 2026</div>
+        <p>Source of truth for actual traffic — Mar 1 to Nov 30, 2026. June remains the best month on record (960 clicks). Clicks recovered to 877 in November (825 in October) and impressions rose to 59,288, but both are still below August (922 clicks, 64,631 impressions). Queries, pages, devices, countries and search appearance below are November 2026 only.</p></div>
+        <div class="section-tag">Mar 1 – Nov 30, 2026</div>
       </div>
 
       <div class="grid kpi-grid" style="grid-template-columns:repeat(4,1fr); margin-bottom:16px;" id="gscKpiGrid"></div>
@@ -577,7 +569,7 @@ footer .ft-row b{color:var(--text-soft);}
           <canvas id="gscMonthChart" height="110"></canvas>
         </div>
         <div class="card chart-card">
-          <b style="font-family:var(--font-display);font-size:14px;">Device split — clicks — Oct 2026</b>
+          <b style="font-family:var(--font-display);font-size:14px;">Device split — clicks — Nov 2026</b>
           <canvas id="deviceChart" height="110"></canvas>
           <div class="legend-row" id="deviceLegend"></div>
         </div>
@@ -585,7 +577,7 @@ footer .ft-row b{color:var(--text-soft);}
 
       <div class="grid two-col" style="margin-bottom:16px;">
         <div class="card">
-          <b style="font-family:var(--font-display);font-size:14px;">Top queries by clicks — Oct 2026</b>
+          <b style="font-family:var(--font-display);font-size:14px;">Top queries by clicks — Nov 2026</b>
           <div class="table-wrap" style="margin-top:10px;">
             <table id="gscQueriesTable">
               <thead><tr><th>Query</th><th class="num">Clicks</th><th class="num">Impr.</th><th class="num">CTR</th><th class="num">Avg. Pos.</th></tr></thead>
@@ -594,7 +586,7 @@ footer .ft-row b{color:var(--text-soft);}
           </div>
         </div>
         <div class="card">
-          <b style="font-family:var(--font-display);font-size:14px;">Top pages by clicks — Oct 2026</b>
+          <b style="font-family:var(--font-display);font-size:14px;">Top pages by clicks — Nov 2026</b>
           <div class="table-wrap" style="margin-top:10px;">
             <table id="gscPagesTable">
               <thead><tr><th>Page</th><th class="num">Clicks</th><th class="num">CTR</th><th class="num">Pos.</th></tr></thead>
@@ -606,7 +598,7 @@ footer .ft-row b{color:var(--text-soft);}
 
       <div class="grid two-col" style="margin-bottom:16px;">
         <div class="card">
-          <b style="font-family:var(--font-display);font-size:14px;">Search appearance — Oct 2026</b>
+          <b style="font-family:var(--font-display);font-size:14px;">Search appearance — Nov 2026</b>
           <div class="table-wrap" style="margin-top:10px;">
             <table id="gscAppearTable">
               <thead><tr><th>Type</th><th class="num">Clicks</th><th class="num">Impr.</th><th class="num">CTR</th></tr></thead>
@@ -635,7 +627,7 @@ footer .ft-row b{color:var(--text-soft);}
         </div>
       </div>
 
-      <b style="font-family:var(--font-display);font-size:14px;">Top countries by clicks — Oct 2026</b>
+      <b style="font-family:var(--font-display);font-size:14px;">Top countries by clicks — Nov 2026</b>
       <div id="gscCountries" style="margin-top:14px;display:flex;flex-wrap:wrap;gap:10px;"></div>
     </section>
 
@@ -708,7 +700,7 @@ footer .ft-row b{color:var(--text-soft);}
       </div>
       <div class="grid rec-grid" id="recGrid" style="margin-bottom:20px;"></div>
 
-      <b style="font-family:var(--font-display); font-size:14px; display:block; margin-bottom:10px;">Data quality flags — resolve before scaling outreach</b>
+      <b style="font-family:var(--font-display); font-size:14px; display:block; margin-bottom:10px;">Data quality flags</b>
       <div class="grid" style="grid-template-columns:repeat(2,1fr); gap:12px;" id="flagsGrid"></div>
     </section>
 
@@ -724,7 +716,7 @@ footer .ft-row b{color:var(--text-soft);}
     <footer>
       <div class="ft-row">
         <span><b>Euro Auto Design</b> × Skill Bridge SEO — confidential client report</span>
-        <span>Data sources: SEMrush (Mar–Oct 2026 monthly; Sep–Oct read from the Semrush site on Nov 19), Google Search Console (Mar 1–Oct 31; Coverage Nov 16), Shopify (Mar 1–Nov 30, last non-direct click attribution), GA4 organic landing pages (Mar 1–Nov 30), live Semrush backlinks and rankings (Dec 8), PageSpeed (Nov 19) · Sheikh, Skill Bridge</span>
+        <span>Data sources: SEMrush (Mar–Nov 2026 monthly; Sep–Nov read from the Semrush site), Google Search Console (Mar 1–Nov 30; Coverage Nov 16), Shopify (Mar 1–Nov 30, last non-direct click attribution), GA4 organic landing pages (Mar 1–Nov 30), live Semrush backlinks and rankings (Dec 8–9), PageSpeed (Nov 19) · Sheikh, Skill Bridge</span>
         <span id="genDate"></span>
       </div>
     </footer>
@@ -748,21 +740,21 @@ const DATA = {
     category:"Carbon fiber parts & LED lighting for BMW, Audi, Mercedes-AMG, McLaren & Lamborghini",
     market:"United States", seoStart:"March 2026", initials:"EAD"
   },
-  months:["Mar 2026","Apr 2026","May 2026","Jun 2026","Jul 2026","Aug 2026","Sep 2026","Oct 2026"],
+  months:["Mar 2026","Apr 2026","May 2026","Jun 2026","Jul 2026","Aug 2026","Sep 2026","Oct 2026","Nov 2026"],
   kpi:{
-    totalKeywords:[106,484,488,529,526,602,686,638],
-    organicTraffic:[181,185,268,92,232,281,167,168],
-    trafficCost:[194,196,197,98,552,476,494,495],
-    trafficShare:[24,23,37,15,18,null,7,10],
-    top3:[4,4,5,2,3,3,3,4],
-    top10Cumulative:[12,20,16,13,22,20,17,17],
-    authorityScore:[8,8,8,8,8,8,8,8],
-    referringDomains:[0,0,0,124,154,224,null,null],
-    backlinksTotal:[382,382,382,442,523,722,null,null],
-    paidTraffic:[4,2,1,0,0,5,5,0]
+    totalKeywords:[106,484,488,529,526,602,686,638,637],
+    organicTraffic:[181,185,268,92,232,281,167,168,336],
+    trafficCost:[194,196,197,98,552,476,494,495,143],
+    trafficShare:[24,23,37,15,18,null,7,10,3],
+    top3:[4,4,5,2,3,3,3,4,null],
+    top10Cumulative:[12,20,16,13,22,20,17,17,null],
+    authorityScore:[8,8,8,8,8,8,8,8,8],
+    referringDomains:[0,0,0,124,154,224,null,null,null],
+    backlinksTotal:[382,382,382,442,523,722,null,null,null],
+    paidTraffic:[4,2,1,0,0,5,5,0,0]
   },
   rankingDistribution:{
-    top3:[4,4,5,2,3,3,3,4], pos4_10:[8,16,11,13,19,17,14,13], pos11_20:[13,54,54,68,71,61,64,63], pos21_50:[35,224,240,321,322,361,435,386], pos51_100:[32,196,188,116,97,141,148,148], total:[92,494,498,529,526,602,686,638]
+    top3:[4,4,5,2,3,3,3,4,null], pos4_10:[8,16,11,13,19,17,14,13,null], pos11_20:[13,54,54,68,71,61,64,63,null], pos21_50:[35,224,240,321,322,361,435,386,null], pos51_100:[32,196,188,116,97,141,148,148,null], total:[92,494,498,529,526,602,686,638,637]
   },
 
   /* ── GSC: Google Search Console (Mar–Jun 2026, actual clicks) ─────────── */
@@ -775,57 +767,58 @@ const DATA = {
       {month:"Jul 2026", clicks:898, impressions:58384, ctr:1.54},
       {month:"Aug 2026", clicks:922, impressions:64631, ctr:1.43},
       {month:"Sep 2026", clicks:877, impressions:55177, ctr:1.59},
-      {month:"Oct 2026", clicks:825, impressions:49144, ctr:1.68}
+      {month:"Oct 2026", clicks:825, impressions:49144, ctr:1.68},
+      {month:"Nov 2026", clicks:877, impressions:59288, ctr:1.48}
     ],
     topQueries:[
-      {query:"euro auto design", clicks:75, impressions:320, ctr:23.44, pos:1.19},
-      {query:"euroautodesign", clicks:9, impressions:52, ctr:17.31, pos:1.06},
-      {query:"f80 snake eyes", clicks:5, impressions:122, ctr:4.10, pos:1.25},
-      {query:"euro auto", clicks:4, impressions:146, ctr:2.74, pos:7.73},
-      {query:"s58 mods", clicks:4, impressions:16, ctr:25.00, pos:1.31},
-      {query:"g80 headlight delete", clicks:4, impressions:4, ctr:100.00, pos:3.25},
-      {query:"euro auto design reviews", clicks:3, impressions:136, ctr:2.21, pos:10.12},
-      {query:"snake eyes f80", clicks:3, impressions:21, ctr:14.29, pos:2.62},
-      {query:"euroauto", clicks:2, impressions:109, ctr:1.83, pos:7.50},
-      {query:"g20 snake eyes", clicks:2, impressions:24, ctr:8.33, pos:1.33},
-      {query:"bmw f30 snake eyes headlights", clicks:2, impressions:21, ctr:9.52, pos:3.43},
-      {query:"bmw m340i quad exhaust tips", clicks:2, impressions:14, ctr:14.29, pos:8.50},
-      {query:"bmw snake eyes headlights", clicks:1, impressions:181, ctr:0.55, pos:3.34},
-      {query:"audi license plate frame", clicks:1, impressions:99, ctr:1.01, pos:22.95},
-      {query:"bmw m3 snake eyes", clicks:1, impressions:71, ctr:1.41, pos:1.58}
+      {query: "euro auto design", clicks: 31, impressions: 212, ctr: 14.62, pos: 3.45},
+      {query: "euroautodesign", clicks: 8, impressions: 44, ctr: 18.18, pos: 1.02},
+      {query: "euro auto", clicks: 6, impressions: 168, ctr: 3.57, pos: 6.57},
+      {query: "euroauto", clicks: 4, impressions: 209, ctr: 1.91, pos: 7.4},
+      {query: "euro auto design reviews", clicks: 3, impressions: 110, ctr: 2.73, pos: 14.89},
+      {query: "bmw m340i quad exhaust tips", clicks: 3, impressions: 15, ctr: 20.0, pos: 4.8},
+      {query: "m340i quad tips", clicks: 2, impressions: 51, ctr: 3.92, pos: 11.06},
+      {query: "bmw g20 snake eyes", clicks: 2, impressions: 41, ctr: 4.88, pos: 1.63},
+      {query: "audi s line license plate frame", clicks: 2, impressions: 28, ctr: 7.14, pos: 6.32},
+      {query: "quad tips m340i", clicks: 2, impressions: 14, ctr: 14.29, pos: 10.5},
+      {query: "bmw m440i exhaust tips", clicks: 2, impressions: 8, ctr: 25.0, pos: 9.0},
+      {query: "bmw snake eyes headlights", clicks: 1, impressions: 157, ctr: 0.64, pos: 2.8},
+      {query: "f1 license plate frame", clicks: 1, impressions: 76, ctr: 1.32, pos: 10.0},
+      {query: "f80 snake eyes", clicks: 1, impressions: 56, ctr: 1.79, pos: 1.55},
+      {query: "g20 laser headlights", clicks: 1, impressions: 42, ctr: 2.38, pos: 10.43}
     ],
     topPages:[
-      {url:"/", clicks:105, impressions:2647, ctr:3.97, pos:5.69},
-      {url:"/products/dual-color-snake-eyes-style-led-headlights-bmw-f80-m3-f82-f83-m4-f32-f33-f36-4-series", clicks:38, impressions:5210, ctr:0.73, pos:2.53},
-      {url:"/products/m-performance-quad-exhaust-tips-m240i-m340i-m440i", clicks:37, impressions:950, ctr:3.89, pos:8.20},
-      {url:"/blogs/news/the-best-mods-for-bmw-s-s58-engine-unlocking-maximum-performance", clicks:16, impressions:205, ctr:7.80, pos:9.95},
-      {url:"/products/multi-color-headlight-drl-module-set-f97-x3m-f98-x4m-g01-x3-g02-x4", clicks:12, impressions:1103, ctr:1.09, pos:7.08},
-      {url:"/pages/our-reviews-euro-auto-design", clicks:12, impressions:843, ctr:1.42, pos:2.55},
-      {url:"/products/multi-color-drl-led-module-set-bmw-f30-3-series", clicks:12, impressions:716, ctr:1.68, pos:7.66},
-      {url:"/products/multi-color-rgb-snake-eyes-style-led-headlights-bmw-g8x-m3-m4-g22-4-series", clicks:12, impressions:294, ctr:4.08, pos:7.22},
-      {url:"/products/lci-style-clear-sequential-led-tail-lights-bmw-f95-x5m-g05-x5", clicks:12, impressions:166, ctr:7.23, pos:8.00},
-      {url:"/products/lci-style-led-headlights-bmw-g20-3-series-pre-lci", clicks:11, impressions:670, ctr:1.64, pos:8.06}
+      {url: "/", clicks: 61, impressions: 3783, ctr: 1.61, pos: 6.33},
+      {url: "/products/m-performance-quad-exhaust-tips-m240i-m340i-m440i", clicks: 51, impressions: 1198, ctr: 4.26, pos: 8.23},
+      {url: "/products/dual-color-snake-eyes-style-led-headlights-bmw-f80-m3-f82-f83-m4-f32-f33-f36-4-series", clicks: 23, impressions: 4719, ctr: 0.49, pos: 2.56},
+      {url: "/products/multi-color-headlight-drl-module-set-f97-x3m-f98-x4m-g01-x3-g02-x4", clicks: 17, impressions: 1477, ctr: 1.15, pos: 7.61},
+      {url: "/products/multi-color-headlight-drl-module-set-g30-5-series-f90-m5", clicks: 16, impressions: 908, ctr: 1.76, pos: 6.92},
+      {url: "/products/multi-color-rgb-snake-eyes-style-led-headlights-bmw-g8x-m3-m4-g22-4-series", clicks: 16, impressions: 892, ctr: 1.79, pos: 6.92},
+      {url: "/products/multi-color-drl-led-module-set-bmw-f80-m3-f82-m4", clicks: 15, impressions: 1647, ctr: 0.91, pos: 5.6},
+      {url: "/products/multi-color-drl-led-module-set-g80-m3-g82-m4", clicks: 12, impressions: 918, ctr: 1.31, pos: 7.15},
+      {url: "/products/multi-color-drl-led-module-set-bmw-f30-3-series", clicks: 12, impressions: 782, ctr: 1.53, pos: 8.24},
+      {url: "/products/multi-color-headlight-drl-module-set-bmw-g87-m2-g42-2-series", clicks: 12, impressions: 573, ctr: 2.09, pos: 7.96}
     ],
     devices:[
-      {device:"Mobile", clicks:556, impressions:29783, ctr:1.87, pos:6.83},
-      {device:"Desktop", clicks:257, impressions:19050, ctr:1.35, pos:18.42},
-      {device:"Tablet", clicks:12, impressions:311, ctr:3.86, pos:6.68}
+      {device: "Mobile", clicks: 599, impressions: 38563, ctr: 1.55, pos: 8.3},
+      {device: "Desktop", clicks: 265, impressions: 20323, ctr: 1.3, pos: 15.95},
+      {device: "Tablet", clicks: 13, impressions: 402, ctr: 3.23, pos: 6.16}
     ],
     countries:[
-      {country:"United States", clicks:265},
-      {country:"Canada", clicks:43},
-      {country:"Germany", clicks:35},
-      {country:"United Kingdom", clicks:29},
-      {country:"Netherlands", clicks:20},
-      {country:"Australia", clicks:20},
-      {country:"Sweden", clicks:20},
-      {country:"Poland", clicks:18},
-      {country:"Portugal", clicks:17},
-      {country:"Belgium", clicks:16}
+      {country: "United States", clicks: 263},
+      {country: "Canada", clicks: 39},
+      {country: "Australia", clicks: 24},
+      {country: "Germany", clicks: 23},
+      {country: "Belgium", clicks: 23},
+      {country: "United Kingdom", clicks: 22},
+      {country: "Netherlands", clicks: 22},
+      {country: "France", clicks: 19},
+      {country: "Italy", clicks: 18},
+      {country: "Poland", clicks: 17}
     ],
     searchAppearance:[
-      {type:"Product snippets", clicks:442, impressions:22071, ctr:2.00},
-      {type:"Merchant listings", clicks:15, impressions:125, ctr:12.00}
+      {type: "Product snippets", clicks: 486, impressions: 25263, ctr: 1.92},
+      {type: "Merchant listings", clicks: 32, impressions: 230, ctr: 13.91}
     ],
     indexCoverage:{indexed:1068, notIndexed:681,
       issues:[
@@ -919,31 +912,30 @@ const DATA = {
     {kw:"bmw snake eyes headlights",       traffic:4,   pos:"SF", vol:"110", intent:"Informational", url:"—"}
   ],
   quickWins:[
-    {kw:"f90 m5 blue drl", pos:6, vol:1300, potential:"~130/mo at #3 (+44)", url:"/products/multi-color-headlight-drl-module-set-g30", priority:"High"},
-    {kw:"g80 m3 euro lights", pos:16, vol:1300, potential:"~130/mo at #3 (+98)", url:"/products/csl-style-led-taillights-g80-m3-g20-3-series", priority:"High"},
-    {kw:"f90 m5 drl", pos:17, vol:1000, potential:"~100/mo at #3 (+77)", url:"/products/multi-color-headlight-drl-module-set-g30", priority:"High"},
-    {kw:"f80 f82 lights", pos:14, vol:1000, potential:"~100/mo at #3 (+72)", url:"/products/multi-color-drl-led-module-set-bmw-f80-m3", priority:"High"},
-    {kw:"g80 m3 cs euro lights", pos:5, vol:880, potential:"~88/mo at #3 (+18)", url:"/products/multi-color-drl-led-module-set-g80-m3-g82-m4", priority:"High"},
-    {kw:"f80 f82 euro tailights", pos:20, vol:880, potential:"~88/mo at #3 (+71)", url:"/products/csl-style-led-taillights-f82-m4-f32-3-series", priority:"High"},
-    {kw:"audi number plate frame", pos:19, vol:880, potential:"~88/mo at #3 (+70)", url:"/products/audi-s-carbon-fiber-license-plate-frame", priority:"High"},
-    {kw:"dry carbon vs wet carbon", pos:20, vol:480, potential:"~48/mo at #3 (+39)", url:"/blogs/news/wet-carbon-vs-dry-carbon-fiber-whats-the-difference", priority:"Medium"},
-    {kw:"autodesign", pos:14, vol:320, potential:"~32/mo at #3 (+23)", url:"/", priority:"Medium"},
-    {kw:"mtc style abs side skirts - bmw f87 m2", pos:19, vol:260, potential:"~26/mo at #3 (+21)", url:"/products/mtc-style-carbon-fiber-side-skirts-f87-m2", priority:"Medium"},
-    {kw:"dry carbon fiber vs wet", pos:10, vol:210, potential:"~21/mo at #3 (+13)", url:"/blogs/news/wet-carbon-vs-dry-carbon-fiber-whats-the-difference", priority:"Medium"},
-    {kw:"wet carbon fiber vs dry", pos:16, vol:210, potential:"~21/mo at #3 (+16)", url:"/blogs/news/wet-carbon-vs-dry-carbon-fiber-whats-the-difference", priority:"Medium"},
-    {kw:"dry carbon fiber vs wet carbon fiber", pos:17, vol:210, potential:"~21/mo at #3 (+17)", url:"/blogs/news/wet-carbon-vs-dry-carbon-fiber-whats-the-difference", priority:"Medium"},
-    {kw:"m340i exhaust tips", pos:18, vol:170, potential:"~17/mo at #3 (+14)", url:"/products/m-performance-quad-exhaust-tips-m240i-m340i", priority:"Medium"},
-    {kw:"bmw snake eyes", pos:9, vol:170, potential:"~17/mo at #3 (+10)", url:"/products/snake-eyes-style-led-headlights-bmw-f30", priority:"Medium"},
-    {kw:"euro auto design", pos:15, vol:140, potential:"~14/mo at #3 (+11)", url:"/pages/our-reviews-euro-auto-design", priority:"Medium"},
-    {kw:"f22 interior", pos:20, vol:140, potential:"~14/mo at #3 (+12)", url:"/products/full-carbon-interior-set-f22-f23-2-series", priority:"Medium"},
-    {kw:"snake eye headlights", pos:9, vol:140, potential:"~14/mo at #3 (+8)", url:"/products/snake-eyes-style-led-headlights-bmw-f30", priority:"Medium"},
-    {kw:"lamborghini aventador center console", pos:11, vol:140, potential:"~14/mo at #3 (+9)", url:"/products/carbon-fiber-side-center-console-trim-lamborghini", priority:"Medium"},
-    {kw:"audi carbon fiber license plate frame", pos:4, vol:140, potential:"~14/mo at #3 (+0)", url:"/products/audi-carbon-fiber-license-plate-frame", priority:"Medium"},
-    {kw:"euro headlights", pos:14, vol:140, potential:"~14/mo at #3 (+10)", url:"/collections/headlights", priority:"Medium"},
-    {kw:"f1 license plate frame", pos:13, vol:140, potential:"~14/mo at #3 (+10)", url:"/products/f1-amg-carbon-fiber-license-plate-frame", priority:"Medium"},
-    {kw:"wet vs dry carbon fiber", pos:12, vol:140, potential:"~14/mo at #3 (+10)", url:"/blogs/news/wet-carbon-vs-dry-carbon-fiber-whats-the-difference", priority:"Medium"},
-    {kw:"snake eyes bmw", pos:5, vol:110, potential:"~11/mo at #3 (+3)", url:"/products/snake-eyes-style-led-headlights-bmw-f30", priority:"Medium"},
-    {kw:"audi s5 rear diffuser", pos:6, vol:110, potential:"~11/mo at #3 (+4)", url:"/products/btx-style-carbon-fiber-rear-diffuser-audi-s5", priority:"Medium"}
+    {kw:"audi license plate frame", pos:18, vol:1300, potential:"~130/mo at #3", url:"/products/audi-s-carbon-fiber-license-plate-frame", priority:"High"},
+    {kw:"audi rs6 v1", pos:6, vol:590, potential:"~59/mo at #3", url:"/products/euro-auto-style-v1-carbon-fiber-front-bumper-canards-audi-rs6-rs7-c8", priority:"High"},
+    {kw:"mclaren 720s interior", pos:14, vol:590, potential:"~59/mo at #3", url:"/products/full-interior-carbon-fiber-bundle-mclaren-720s", priority:"High"},
+    {kw:"e92 headlights", pos:9, vol:480, potential:"~48/mo at #3", url:"/products/dual-color-led-style-headlights-bmw-e92-coupe-e93-convertible-m3-3-series", priority:"High"},
+    {kw:"f97", pos:18, vol:480, potential:"~48/mo at #3", url:"/collections/bmw-f97-x3m", priority:"High"},
+    {kw:"dry carbon", pos:16, vol:390, potential:"~39/mo at #3", url:"/blogs/news/wet-carbon-vs-dry-carbon-fiber-what-s-the-difference-and-which-one-is-right-for-your-build", priority:"High"},
+    {kw:"f90 m5 headlights carbon", pos:20, vol:390, potential:"~39/mo at #3", url:"/products/st-style-carbon-fiber-front-lip-f90-m5-lci-only", priority:"High"},
+    {kw:"bmw drl", pos:12, vol:260, potential:"~26/mo at #3", url:"/pages/bmw-taillights-drl-headlights", priority:"Medium"},
+    {kw:"clear gts tail lights bmw x3", pos:15, vol:210, potential:"~21/mo at #3", url:"/products/gts-style-led-tail-lights-g01-x3-f97-x3m", priority:"Low"},
+    {kw:"bmw m performance exhaust tip", pos:12, vol:210, potential:"~21/mo at #3", url:"/blogs/news/m-performance-style-carbon-fiber-exhaust-tips-the-ultimate-finishing-touch-for-your-bmw", priority:"Low"},
+    {kw:"f90 m5 carbon headlights", pos:12, vol:210, potential:"~21/mo at #3", url:"/collections/bmw-f90-m5-carbon-fiber-parts-accessories", priority:"Low"},
+    {kw:"snake eyes bmw", pos:8, vol:170, potential:"~17/mo at #3", url:"/products/snake-eyes-style-led-headlights-bmw-f30-3-series", priority:"Medium"},
+    {kw:"lci headlights", pos:18, vol:170, potential:"~17/mo at #3", url:"/products/lci-style-led-headlights-bmw-g20-3-series-pre-lci", priority:"Low"},
+    {kw:"bmw s58 engine tuning", pos:16, vol:170, potential:"~17/mo at #3", url:"/blogs/news/the-best-mods-for-bmw-s-s58-engine-unlocking-maximum-performance", priority:"Low"},
+    {kw:"pre lci style lci headlights f90 m5", pos:10, vol:170, potential:"~17/mo at #3", url:"/products/lci-style-led-headlights-bmw-f90-m5-g30-5-series-2018-2020", priority:"Medium"},
+    {kw:"pre lci headlights f90", pos:13, vol:170, potential:"~17/mo at #3", url:"/products/lci-style-led-headlights-bmw-f90-m5-g30-5-series-2018-2020", priority:"Low"},
+    {kw:"snake eye headlights", pos:18, vol:170, potential:"~17/mo at #3", url:"/products/snake-eyes-style-led-headlights-bmw-f30-3-series", priority:"Low"},
+    {kw:"f90 m5 cs chassis parts", pos:13, vol:170, potential:"~17/mo at #3", url:"/collections/bmw-f90-m5-carbon-fiber-parts-accessories", priority:"Low"},
+    {kw:"wet carbon vs dry carbon", pos:9, vol:170, potential:"~17/mo at #3", url:"/blogs/news/wet-carbon-vs-dry-carbon-fiber-what-s-the-difference-and-which-one-is-right-for-your-build", priority:"Medium"},
+    {kw:"bmw g on steering wheel", pos:20, vol:170, potential:"~17/mo at #3", url:"/products/bmw-g-chassis-full-customizable-steering-wheel", priority:"Low"},
+    {kw:"bmw m performance exhaust tips", pos:14, vol:140, potential:"~14/mo at #3", url:"/blogs/news/m-performance-style-carbon-fiber-exhaust-tips-the-ultimate-finishing-touch-for-your-bmw", priority:"Low"},
+    {kw:"audi number plate frame", pos:19, vol:140, potential:"~14/mo at #3", url:"/products/audi-s-carbon-fiber-license-plate-frame", priority:"Low"},
+    {kw:"bmw m3 g80 interior", pos:6, vol:140, potential:"~14/mo at #3", url:"/products/full-interior-carbon-fiber-center-panel-trim-g80-m3-g82-g83-m4", priority:"Low"},
+    {kw:"bmw carbon fiber spoiler", pos:5, vol:140, potential:"~14/mo at #3", url:"/products/od-b-style-carbon-fiber-spoiler-g87-m2", priority:"Low"}
   ],
   technicalSEO:{
     auditDate:"June 1, 2026", siteHealth:89, aiSearchHealth:84,
@@ -979,28 +971,11 @@ const DATA = {
     {domain:"accio.com",           type:"Legitimate", anchor:"Euroautodesign", links:1,  note:"F32 side skirts article — good"},
     {domain:"no.search.yahoo.com", type:"Legitimate", anchor:"URL listing",    links:1,  note:"Yahoo search result — fine"}
   ],
-  backlinkTargets:[
-    {p:"CRITICAL", domain:"m3list.com", niche:"BMW Community", method:"Outreach", da:45, status:"Sent — no reply"},
-    {p:"CRITICAL", domain:"bimmer-invasion.com", niche:"BMW Community", method:"Outreach", da:38, status:"Sent — no reply"},
-    {p:"HIGH", domain:"i4talk.com", niche:"BMW Community", method:"Manual", da:32, status:"Sent — no reply"},
-    {p:"HIGH", domain:"r8talk.com", niche:"Audi Community", method:"Manual", da:28, status:"Sent — no reply"},
-    {p:"HIGH", domain:"macanforum.com", niche:"Porsche Community", method:"Manual", da:35, status:"Sent — no reply"},
-    {p:"HIGH", domain:"10kwraps.com", niche:"Car Styling", method:"Outreach", da:22, status:"Pending"},
-    {p:"HIGH", domain:"provenexpert.com", niche:"Review Platform", method:"Manual", da:72, status:"Pending"},
-    {p:"HIGH", domain:"montrealracing.com", niche:"Racing Community", method:"Outreach", da:40, status:"Pending"},
-    {p:"MEDIUM", domain:"vwroc.com", niche:"VW Community", method:"Manual", da:30, status:"Pending"},
-    {p:"MEDIUM", domain:"babybmw.net", niche:"Auto Enthusiast", method:"Manual", da:"20–40", status:"Pending"},
-    {p:"MEDIUM", domain:"storeleads.app", niche:"Auto Enthusiast", method:"Manual", da:"20–40", status:"Pending"},
-    {p:"MEDIUM", domain:"activeboard.com", niche:"Auto Enthusiast", method:"Manual", da:"20–40", status:"Pending"},
-    {p:"MEDIUM", domain:"list.ly", niche:"Auto Enthusiast", method:"Manual", da:"20–40", status:"Pending"},
-    {p:"MEDIUM", domain:"gr-yaris.co.uk", niche:"Auto Enthusiast", method:"Manual", da:"20–40", status:"Pending"},
-    {p:"MEDIUM", domain:"q3ownersclub.co.uk", niche:"Auto Enthusiast", method:"Manual", da:"20–40", status:"Pending"},
-    {p:"LOW", domain:"viesearch.com", niche:"Auto Enthusiast", method:"Manual", da:"20–40", status:"Pending"},
-    {p:"LOW", domain:"trustlink.org", niche:"Auto Enthusiast", method:"Manual", da:"20–40", status:"Pending"},
-    {p:"LOW", domain:"huzzaz.com", niche:"Auto Enthusiast", method:"Manual", da:"20–40", status:"Pending"},
-    {p:"LOW", domain:"abilogic.com", niche:"Auto Enthusiast", method:"Manual", da:"20–40", status:"Pending"},
-    {p:"LOW", domain:"friendbookmark.com", niche:"Auto Enthusiast", method:"Manual", da:"20–40", status:"Pending"}
-  ],
+  backlinkProfile:{
+    asOf:"Dec 8, 2026", backlinks:"5.3K", refDomains:"3.2K", authority:8, toHomepage:"2,853", follow:"94% follow / 6% nofollow", lowAuthority:"99% of domains at authority 0–10",
+    tld:[{n:".shop",c:526},{n:".website",c:392},{n:".site",c:387}],
+    country:[{n:"Singapore",c:53},{n:"Moldova",c:19},{n:"United States",c:13},{n:"United Kingdom",c:5}]
+  },
   monthlyTimeline:[
     {month:"March 2026", tag:"Baseline & Audit", status:"done", items:[
       "SEMrush baseline audit — 106 keywords tracked, ~181 est. monthly traffic",
@@ -1019,7 +994,7 @@ const DATA = {
     {month:"May 2026", tag:"Execution", status:"done", items:[
       "\"f90 m5 carbon headlights\" jumped position 21 → 2 — biggest win to date",
       "Traffic grew 185 → 268 (+44.9%), traffic share 23% → 37%",
-      "H1 implementation, internal linking, schema markup and backlink outreach carried into June"
+      "H1 implementation, internal linking and schema markup carried into June"
     ]},
     {month:"June 2026", tag:"Completed", status:"done", items:[
       "Best GSC month on record — 960 actual clicks (+43% vs May), 55,630 impressions",
@@ -1034,7 +1009,6 @@ const DATA = {
       "526 keywords tracked, 22 in top 10 (best count yet), 3 in top 3",
       "GSC July confirmed: 898 clicks / 58,384 impressions / 1.54% CTR",
       "Full backlink audit completed — 40 toxic domains identified and disavow file uploaded to GSC",
-      "Outreach sent to all 5 priority targets (m3list.com, bimmer-invasion.com, i4talk.com, r8talk.com, macanforum.com) — no responses yet",
       "Referring domains grew to 154 (from 124), 523 total backlinks — up 37% from March baseline"
     ]},
     {month:"August 2026", tag:"Completed", status:"done", items:[
@@ -1043,7 +1017,6 @@ const DATA = {
       "New traffic drivers: f90 M5 blue DRL page (57 est. traffic), G82 M4 steering wheel backplate (31), F90 M5 style hood (25)",
       "Backlinks 722 / referring domains 224 in SEMrush; disavowed PBN domains remain in its index",
       "PageSpeed re-run Sep 22: real-user CWV passed, mobile lab score 39 — performance work needed",
-      "Outreach to the original 5 targets still unanswered; tracking continues"
     ]},
     {month:"September 2026", tag:"Completed", status:"done", items:[
       "SEMrush: 686 keywords (best keyword count of the engagement), traffic 167 (-41% vs Aug), traffic share 7%",
@@ -1057,19 +1030,27 @@ const DATA = {
       "GSC October: 825 clicks / 49,144 impressions / 1.68% CTR; homepage earned 105 clicks at 3.97% CTR",
       "Index coverage (Nov 16 export): 1,068 indexed, 681 not indexed, down from 1,210; crawled-not-indexed fell from 426 to 113",
       "PageSpeed Nov 19: mobile lab score 54 (39 in September); real-user Core Web Vitals pass",
-      "Semrush live view swung from 79 traffic on Nov 18 to 354 on Dec 8 (660 US keywords), so wait for the monthly November figure before calling a trend"
+      "Semrush live view swung from 79 traffic on Nov 18 to 354 on Dec 8 (660 US keywords); the monthly November figure (336) now settles it"
+    ]},
+    {month:"November 2026", tag:"Completed", status:"done", items:[
+      "SEMrush: traffic 336 (up from 168 in October), 637 keywords, traffic cost $143, traffic share 3%, Authority Score 8",
+      "GSC November: 877 clicks / 59,288 impressions / 1.48% CTR; impressions up 21% on October, clicks up 6%",
+      "The brand query 'euro auto design' dropped from 75 clicks in October to 31, with its average position moving from 1.19 to 3.45; the homepage earned 61 clicks at 1.61% CTR (105 at 3.97% in October)",
+      "Merchant listings recovered slightly: 230 impressions and 32 clicks (125 impressions in October)",
+      "Shopify: 189 orders from a Google referrer in November (100 in March)",
+      "Index coverage (Nov 16 export) and PageSpeed (Nov 19) are the latest available; Semrush Site Audit re-run on Dec 9"
     ]}
   ],
   keyFindings:[
     {type:"strength", label:"Strength", text:"Index health improved sharply. The Nov 16 Coverage export shows 1,068 indexed pages and 681 not indexed, down from 1,210 in the Aug 19 export. Crawled-not-indexed pages fell from 426 to 113."},
     {type:"strength", label:"Strength", text:"Real-user Core Web Vitals still pass (LCP 1.3s, INP 137ms, CLS 0.02), and the mobile lab score recovered from 39 to 54 between the Sep 22 and Nov 19 runs."},
-    {type:"strength", label:"Strength", text:"Brand demand is steady: 'euro auto design' brings 112 SEMrush visits a month in Aug, Sep and Oct, and the homepage earned 105 GSC clicks at 3.97% CTR in October."},
-    {type:"weakness", label:"Weakness", text:"Non-branded traffic collapsed. SEMrush shows about 169 non-branded visits in August, 55 in September and 56 in October, while branded stayed at 112. The product and content pages that grew in August have lost visibility."},
-    {type:"weakness", label:"Weakness", text:"Search Console impressions fell 24% from August (64,631) to October (49,144) and clicks from 922 to 825. Merchant listings collapsed from 1,823 impressions in August to 125 in October. The product feed needs checking in Merchant Center."},
+    {type:"weakness", label:"Weakness", text:"Brand demand weakened in November. The query 'euro auto design' fell from 75 GSC clicks in October to 31 and its average position slipped from 1.19 to 3.45; the homepage earned 61 clicks at 1.61% CTR against 105 at 3.97% in October. Worth checking what now ranks above the store for its own name."},
+    {type:"weakness", label:"Weakness", text:"Semrush estimated traffic doubled to 336 in November, but in the live Dec 8 report the brand term 'euroauto' alone carries 248 of the visits. Treat the rise as brand-led until non-branded keywords are checked for November."},
+    {type:"strength", label:"Strength", text:"Search Console recovered in November: 877 clicks (825 in October) and 59,288 impressions (49,144), with merchant listings back to 230 impressions from 125. Both are still under August (922 clicks, 64,631 impressions), and the Merchant Center feed still needs checking."},
     {type:"weakness", label:"Weakness", text:"The live Semrush view is unstable: 79 traffic on Nov 18, then 354 on Dec 8 with 660 US keywords. Brand search ('euroauto', 248 of the 354) now makes up most of it, so non-branded traffic is still weak. The monthly November figure will settle it."},
     {type:"opportunity", label:"Opportunity", text:"'bmw snake eyes' and 'snake eyes bmw' still rank at the top of the results and in SERP features but convert few impressions to clicks. Title and meta testing on that product page is the quickest click gain."},
     {type:"opportunity", label:"Opportunity", text:"The homepage PageSpeed run lists one Klaviyo popup image of about 1 MB, shown at 745px but uploaded at 3277px. Replacing it is the largest single image saving and likely helps the 15.8s lab LCP."},
-    {type:"weakness", label:"Weakness", text:"Semrush on Dec 8 shows 5.3K backlinks and 3.2K referring domains, against 722 and 224 at the Sep 22 report. It is spam: 99% of the domains have authority 0–10, about 41% sit on .shop, .website and .site (1,305 domains), 2,853 point at the homepage, and the anchors read like 'high quality do…ks online cheap' and 'boost search ra…ority backlinks'. Most come from Singapore and Moldova. The disavow file needs another pass. The five outreach targets have still not replied."},
+    {type:"weakness", label:"Weakness", text:"Semrush on Dec 8 shows 5.3K backlinks and 3.2K referring domains, against 722 and 224 at the Sep 22 report. It is spam: 99% of the domains have authority 0–10, about 41% sit on .shop, .website and .site (1,305 domains), 2,853 point at the homepage, and the anchors read like 'high quality do…ks online cheap' and 'boost search ra…ority backlinks'. Most come from Singapore and Moldova. The disavow file needs another pass."},
     {type:"strength", label:"Strength", text:"Orders from a Google referrer rose from 100 in March to 189 in November, and sales from $49K to $72K (peak $81K in October). Paid and organic are mixed in that figure, so it does not prove organic growth, but total sales have not followed the August to October dip in Semrush traffic."},
     {type:"weakness", label:"Weakness", text:"Google organic revenue is small and uneven. March was $16.8K from 5 orders. From April to November it ran between about $1.3K and $3.3K a month (June was negative after a refund), with 2 to 5 orders most months. November was the best month for orders, with 12, even though Semrush traffic fell."},
     {type:"opportunity", label:"Opportunity", text:"GA4 shows product pages carry 58% of organic sessions and 77% of organic revenue ($30.3K of $39.3K). Collections get only 513 sessions across 65 pages and the 21 blog posts bring 201 sessions with no revenue, so category pages are the weakest part of the organic footprint."},
@@ -1078,7 +1059,7 @@ const DATA = {
   ],
   recommendations:{
     quickWins:{window:"0–30 days", items:[
-      "Check the product feed in Google Merchant Center: merchant listing impressions fell from 1,823 (Aug) to 125 (Oct)",
+      "Check the product feed in Google Merchant Center: merchant listing impressions fell from 1,823 (Aug) to 125 (Oct) and only reached 230 in Nov",
       "Replace the oversized Klaviyo popup image (about 1 MB, 3277px shown at 745px) and recompress product images; PageSpeed flags 1,216 KiB of image savings",
       "Rewrite title and meta for the 'bmw snake eyes' product page to lift CTR",
       "Extend the disavow file with the spam cluster Semrush now shows (3.2K referring domains, mostly .shop, .website and .site)"
@@ -1086,7 +1067,6 @@ const DATA = {
     mediumPriority:{window:"30–60 days", items:[
       "Rebuild non-branded visibility: review the f90 M5 blue DRL, G82 M4 steering wheel backplate and F90 M5 hood pages, which led August traffic",
       "Fix the 169 GSC 404s and decide which of the 113 crawled-not-indexed pages should be indexed or canonicalised",
-      "Follow up with the 5 unanswered outreach targets, then move to the next tier",
       "Add Product, BreadcrumbList and FAQ schema on the top-20 product pages"
     ]},
     longTerm:{window:"60–90+ days", items:[
@@ -1098,14 +1078,14 @@ const DATA = {
   },
   dataQualityFlags:[
     {title:"PageSpeed field data is origin-level", detail:"The Nov 19 run had insufficient real-user data for the homepage URL, so the Core Web Vitals shown are for the whole origin. Lab scores are for the homepage only."},
-    {title:"Backlink counts have no monthly history", detail:"Semrush backlink totals are live, not monthly. The Sep and Oct values are blank; live Dec 8 shows 5.3K backlinks and 3.2K referring domains."},
+    {title:"Backlink counts have no monthly history", detail:"Semrush backlink totals are live, not monthly. The Sep, Oct and Nov values are blank; live Dec 8 shows 5.3K backlinks and 3.2K referring domains."},
     {title:"Business address conflict", detail:"FAQ page lists Orange County, CA; footer/policy pages list Sacramento, CA. Must resolve to one verified address before any citation or directory submissions."},
     {title:"Warranty terms undefined", detail:"The site references a manufacturer's warranty but doesn't publish a duration or coverage terms anywhere — needed before the warranty FAQ can go live."}
   ],
   dataRoadmap:[
         {title:"Competitor Keyword Gap", note:"Side-by-side keyword gap vs bimmertrend.com and westcoasteuros.com (top competitors) will populate once a SEMrush Keyword Gap export is shared.", needs:"SEMrush Keyword Gap export"},
     {title:"Site Audit re-run", note:"The technical audit, AI-bot flags and crawl counts are still from the Jun 1 SEMrush Site Audit. A fresh audit will update them.", needs:"New SEMrush Site Audit overview"},
-    {title:"Traffic Share % (Aug)", note:"The August SEMrush export did not include traffic share, so Aug shows a dash. Jun 15%, Jul 18%, Sep 7% and Oct 10% are from SEMrush.", needs:"SEMrush Compare Domains or Traffic Share %"},
+    {title:"Traffic Share % (Aug)", note:"The August SEMrush export did not include traffic share, so Aug shows a dash. Jun 15%, Jul 18%, Sep 7%, Oct 10% and Nov 3% are from SEMrush.", needs:"SEMrush Compare Domains or Traffic Share %"},
     {title:"Backlink Growth Trend", note:"Month-by-month referring domain growth chart will populate once SEMrush Backlink Analytics historical export is provided.", needs:"SEMrush Backlink Analytics export"},
     {title:"Authority Score History", note:"Authority score trend line will populate once monthly Domain Overview exports are added — currently shows flat at 8.", needs:"Monthly Domain Overview exports"},
     {title:"GSC Click-Position Histogram", note:"Full query-level data beyond top-1000 queries will populate with a full GSC data export or API connection.", needs:"Full GSC export / API"}
@@ -1156,22 +1136,24 @@ function chip(deltaVal, suffix=''){
 /* ============================================================
    STATE
    ============================================================ */
-let currentMonth = 7; // Oct 2026 latest month
+let currentMonth = 8; // Nov 2026 latest month
 
 /* ============================================================
    RENDER: KPI cards
    ============================================================ */
 function renderKPIs(){
   const k = DATA.kpi; const i = currentMonth; const prev = Math.max(0, i-1);
+  const d = (a,b)=> (a===null||a===undefined||b===null||b===undefined) ? null : a-b;
+  const v = (a,pre)=> (a===null||a===undefined) ? '—' : (pre||'')+a;
   const cards = [
-    {key:'keywords', label:'Total Keywords Tracked', val:k.totalKeywords[i], mom:k.totalKeywords[i]-k.totalKeywords[prev], base:k.totalKeywords[i]-k.totalKeywords[0], baseLabel:'vs Mar baseline'},
-    {key:'traffic', label:'Est. Organic Traffic', val:k.organicTraffic[i], mom:k.organicTraffic[i]-k.organicTraffic[prev], base:k.organicTraffic[i]-k.organicTraffic[0], baseLabel:'vs Mar baseline'},
-    {key:'top3', label:'Top 3 Rankings', val:k.top3[i], mom:k.top3[i]-k.top3[prev], base:k.top3[i]-k.top3[0], baseLabel:'vs Mar baseline'},
-    {key:'page1', label:'Page 1 Keywords (Top 10)', val:k.top10Cumulative[i], mom:k.top10Cumulative[i]-k.top10Cumulative[prev], base:k.top10Cumulative[i]-k.top10Cumulative[0], baseLabel:'vs Mar baseline'},
-    {key:'share', label:'Traffic Share', val:k.trafficShare[i]!==null ? k.trafficShare[i]+'%' : '—', mom:(k.trafficShare[i]!==null&&k.trafficShare[prev]!==null)?k.trafficShare[i]-k.trafficShare[prev]:null, base:(k.trafficShare[i]!==null&&k.trafficShare[0]!==null)?k.trafficShare[i]-k.trafficShare[0]:null, baseLabel:'pp vs Mar baseline', suffix:'pp'},
-    {key:'cost', label:'Traffic Cost Value', val:k.trafficCost[i]!==null ? '$'+k.trafficCost[i] : '—', mom:k.trafficCost[i]-k.trafficCost[prev], base:k.trafficCost[i]-k.trafficCost[0], baseLabel:'vs Mar baseline', prefix:'$'},
-    {key:'authority', label:'Authority Score', val:k.authorityScore[i], mom:k.authorityScore[i]-k.authorityScore[prev], base:k.authorityScore[i]-k.authorityScore[0], baseLabel:'vs Mar baseline', flatWarn:true},
-    {key:'links', label:'Referring Domains', val:k.referringDomains[i]!==null ? k.referringDomains[i] : '—', mom:(k.referringDomains[i]!==null&&k.referringDomains[prev]!==null)?k.referringDomains[i]-k.referringDomains[prev]:null, base:(k.referringDomains[i]!==null)?k.referringDomains[i]-k.referringDomains[0]:null, baseLabel:'not in monthly SEMrush export — live Dec 8: 3.2K', flatWarn:true}
+    {key:'keywords', label:'Total Keywords Tracked', val:v(k.totalKeywords[i]), mom:d(k.totalKeywords[i],k.totalKeywords[prev]), base:d(k.totalKeywords[i],k.totalKeywords[0]), baseLabel:'vs Mar baseline'},
+    {key:'traffic', label:'Est. Organic Traffic', val:v(k.organicTraffic[i]), mom:d(k.organicTraffic[i],k.organicTraffic[prev]), base:d(k.organicTraffic[i],k.organicTraffic[0]), baseLabel:'vs Mar baseline'},
+    {key:'top3', label:'Top 3 Rankings', val:v(k.top3[i]), mom:d(k.top3[i],k.top3[prev]), base:d(k.top3[i],k.top3[0]), baseLabel:'vs Mar baseline'},
+    {key:'page1', label:'Page 1 Keywords (Top 10)', val:v(k.top10Cumulative[i]), mom:d(k.top10Cumulative[i],k.top10Cumulative[prev]), base:d(k.top10Cumulative[i],k.top10Cumulative[0]), baseLabel:'vs Mar baseline'},
+    {key:'share', label:'Traffic Share', val:k.trafficShare[i]!==null ? k.trafficShare[i]+'%' : '—', mom:d(k.trafficShare[i],k.trafficShare[prev]), base:d(k.trafficShare[i],k.trafficShare[0]), baseLabel:'pp vs Mar baseline', suffix:'pp'},
+    {key:'cost', label:'Traffic Cost Value', val:v(k.trafficCost[i],'$'), mom:d(k.trafficCost[i],k.trafficCost[prev]), base:d(k.trafficCost[i],k.trafficCost[0]), baseLabel:'vs Mar baseline', prefix:'$'},
+    {key:'authority', label:'Authority Score', val:v(k.authorityScore[i]), mom:d(k.authorityScore[i],k.authorityScore[prev]), base:d(k.authorityScore[i],k.authorityScore[0]), baseLabel:'vs Mar baseline', flatWarn:true},
+    {key:'links', label:'Referring Domains', val:k.referringDomains[i]!==null ? k.referringDomains[i] : '3.2K (live)', mom:null, base:null, baseLabel:'no monthly history; live Semrush count'},
   ];
   document.getElementById('kpiGrid').innerHTML = cards.map(c=>{
     const momChip = c.flatWarn && c.mom===0 ? `<span class="chip warn">⚠ action needed</span>` : chip(c.suffix? c.mom : (typeof c.val==='string' && c.val.includes('%') ? c.mom : c.mom), c.suffix||'');
@@ -1187,16 +1169,16 @@ function renderKPIs(){
 function renderExec(){
   const k = DATA.kpi;
   document.getElementById('execNarrative').innerHTML =
-    `Over <b>8 months (March – October 2026)</b>, Euro Auto Design's organic footprint grew <b>from 106 to 638 keywords</b>, with a peak of 686 in September. `
-    + `Estimated traffic peaked at <b>281 in August</b> and has since settled at <b>167 in September and 168 in October</b>. Brand traffic is steady at 112 a month, so the fall is all <b>non-branded</b> (about 169 in August, 56 in October). `
-    + `Search Console tells the same story: clicks eased from 922 in August to <b>825 in October</b> and impressions fell 24%. Index health improved: <b>1,068 pages indexed</b> and not-indexed pages down from 1,210 to <b>681</b>. `
-    + `Real-user Core Web Vitals <b>pass</b>, and the mobile lab score recovered from 39 to <b>54</b>. The live Semrush view moved from 79 on Nov 18 to 354 on Dec 8, so the November reading is not settled. `
-    + `Semrush backlinks have jumped to 5.3K, and the new links are spam. The 5 outreach targets have not replied. `
+    `Over <b>9 months (March – November 2026)</b>, Euro Auto Design's organic footprint grew <b>from 106 to 637 keywords</b>, with a peak of 686 in September. `
+    + `Estimated traffic peaked at <b>281 in August</b>, settled at <b>167 and 168 in September and October</b>, and rose to <b>336 in November</b>, led by the brand term. `
+    + `Search Console recovered in November: <b>877 clicks and 59,288 impressions</b> (825 and 49,144 in October). The brand query 'euro auto design' lost clicks, from 75 to 31. Index health improved: <b>1,068 pages indexed</b> and not-indexed pages down from 1,210 to <b>681</b> (Nov 16 export). `
+    + `Real-user Core Web Vitals <b>pass</b>, and the mobile lab score recovered from 39 to <b>54</b>. `
+    + `Semrush now counts 5.3K backlinks, and the new links are spam. `
     + `On Shopify, Google organic brought <b>$37,531 from 53 orders between March and November</b>, against $13,847 and 29 orders in the previous period, but Google Ads still carries about 73% of revenue.`;
   document.getElementById('execStats').innerHTML = `
-    <div class="exec-stat"><b>168</b><span>Oct traffic (flat vs Sep)</span></div>
-    <div class="exec-stat"><b>638</b><span>Keywords ranked, Oct (-7%)</span></div>
-    <div class="exec-stat"><b>825</b><span>GSC clicks, Oct 2026</span></div>
+    <div class="exec-stat"><b>336</b><span>Nov traffic (168 in Oct)</span></div>
+    <div class="exec-stat"><b>637</b><span>Keywords ranked, Nov (flat)</span></div>
+    <div class="exec-stat"><b>877</b><span>GSC clicks, Nov 2026</span></div>
     <div class="exec-stat"><b>CWV ✓</b><span>Core Web Vitals passed</span></div>
   `;
 }
@@ -1299,15 +1281,6 @@ function renderCharts(){
     options:{ responsive:true, cutout:'62%', plugins:{legend:{position:'bottom', labels:{boxWidth:10,boxHeight:10,usePointStyle:true}}} }
   });
 
-  // Backlink priority donut
-  const tiers = ['CRITICAL','HIGH','MEDIUM','LOW'];
-  const tierCounts = tiers.map(t=>DATA.backlinkTargets.filter(b=>b.p===t).length);
-  charts.priority = new Chart(document.getElementById('priorityChart'), {
-    type:'doughnut',
-    data:{ labels:['Critical','High','Medium','Low'], datasets:[{data:tierCounts, backgroundColor:[red,amber,blue,grid], borderWidth:0}] },
-    options:{ responsive:true, cutout:'62%', plugins:{legend:{position:'bottom', labels:{boxWidth:10,boxHeight:10,usePointStyle:true}}} }
-  });
-
   renderGauges();
 }
 
@@ -1401,28 +1374,22 @@ function renderTechTables(){
 }
 
 function renderBacklinks(){
-  const total = DATA.backlinkTargets.length;
-  const critical = DATA.backlinkTargets.filter(b=>b.p==='CRITICAL').length;
-  const rd = DATA.kpi.referringDomains[currentMonth];
+  const b = DATA.backlinkProfile;
   document.getElementById('backlinkStats').innerHTML = `
-    <div class="card kpi-card"><div class="kpi-label">Total Backlinks (latest)</div><div class="kpi-value">${DATA.kpi.backlinksTotal[currentMonth]!==null?DATA.kpi.backlinksTotal[currentMonth]:"5.3K (live Dec 8)"}</div><div class="kpi-foot">Was 722 at the Sep 22 report; the jump is spam</div></div>
-    <div class="card kpi-card"><div class="kpi-label">Referring Domains (latest)</div><div class="kpi-value">${rd!==null?rd:"3.2K (live Dec 8)"}</div><div class="kpi-foot">⚠ Was 224 at Sep 22; 99% have authority 0–10</div></div>
-    <div class="card kpi-card"><div class="kpi-label">Outreach Targets</div><div class="kpi-value">${total}</div><div class="kpi-foot">${critical} Critical priority pending</div></div>
-    <div class="card kpi-card"><div class="kpi-label">Authority Score</div><div class="kpi-value">${DATA.kpi.authorityScore[currentMonth]}</div><div class="kpi-foot">Still 8 — quality links needed</div></div>
+    <div class="card kpi-card"><div class="kpi-label">Total Backlinks (live)</div><div class="kpi-value">${b.backlinks}</div><div class="kpi-foot">Was 722 at the Sep 22 report; the jump is spam</div></div>
+    <div class="card kpi-card"><div class="kpi-label">Referring Domains (live)</div><div class="kpi-value">${b.refDomains}</div><div class="kpi-foot">⚠ Was 224 at Sep 22; ${b.lowAuthority}</div></div>
+    <div class="card kpi-card"><div class="kpi-label">Pointing to Homepage</div><div class="kpi-value">${b.toHomepage}</div><div class="kpi-foot">${b.follow}</div></div>
+    <div class="card kpi-card"><div class="kpi-label">Authority Score</div><div class="kpi-value">${DATA.kpi.authorityScore[currentMonth]}</div><div class="kpi-foot">Still 8, held down by the spam links</div></div>
   `;
-  const niches = {};
-  DATA.backlinkTargets.forEach(b=>{ niches[b.niche] = (niches[b.niche]||0)+1; });
-  const maxN = Math.max(...Object.values(niches));
-  document.getElementById('nicheBreakdown').innerHTML = Object.entries(niches).sort((a,b)=>b[1]-a[1]).map(([n,c])=>`
-    <div>
-      <div style="display:flex; justify-content:space-between; font-size:12px; margin-bottom:5px;"><span>${n}</span><span class="mono" style="color:var(--text-faint);">${c}</span></div>
-      <div style="height:6px; border-radius:99px; background:var(--surface-2); overflow:hidden;"><div style="height:100%; width:${(c/maxN)*100}%; background:var(--gold-500); border-radius:99px;"></div></div>
-    </div>`).join('');
-
-  document.querySelector('#backlinkTable tbody').innerHTML = DATA.backlinkTargets.map(b=>`
-    <tr><td><span class="badge ${b.p==='CRITICAL'?'critical':b.p.toLowerCase()}">${b.p}</span></td>
-    <td class="mono">${b.domain}</td><td>${b.niche}</td><td>${b.method}</td>
-    <td class="num mono">${b.da}</td><td><span class="badge pending">${b.status}</span></td></tr>`).join('');
+  const bars = (arr, id)=>{
+    const mx = Math.max(...arr.map(x=>x.c));
+    document.getElementById(id).innerHTML = arr.map(x=>`
+      <div>
+        <div style="display:flex; justify-content:space-between; font-size:12px; margin-bottom:5px;"><span>${x.n}</span><span class="mono" style="color:var(--text-faint);">${x.c}</span></div>
+        <div style="height:6px; border-radius:99px; background:var(--surface-2); overflow:hidden;"><div style="height:100%; width:${(x.c/mx)*100}%; background:var(--gold-500); border-radius:99px;"></div></div>
+      </div>`).join('');
+  };
+  bars(b.tld,'tldBreakdown'); bars(b.country,'nicheBreakdown');
 }
 
 function renderTimeline(){
@@ -1473,8 +1440,8 @@ function renderGSC(){
   const ti = g.monthly.reduce((s,m)=>s+m.impressions,0);
   const bestM = g.monthly.reduce((a,b)=>b.clicks>a.clicks?b:a);
   document.getElementById('gscKpiGrid').innerHTML = `
-    <div class="card kpi-card"><div class="kpi-label">Total GSC Clicks (Mar–Oct)</div><div class="kpi-value">${fmt(tc)}</div><div class="kpi-foot">Source: Google Search Console</div></div>
-    <div class="card kpi-card"><div class="kpi-label">Total Impressions</div><div class="kpi-value">${(ti/1000).toFixed(0)}K</div><div class="kpi-foot">Mar 1 – Oct 31, 2026</div></div>
+    <div class="card kpi-card"><div class="kpi-label">Total GSC Clicks (Mar–Nov)</div><div class="kpi-value">${fmt(tc)}</div><div class="kpi-foot">Source: Google Search Console</div></div>
+    <div class="card kpi-card"><div class="kpi-label">Total Impressions</div><div class="kpi-value">${(ti/1000).toFixed(0)}K</div><div class="kpi-foot">Mar 1 – Nov 30, 2026</div></div>
     <div class="card kpi-card"><div class="kpi-label">Avg. CTR (period)</div><div class="kpi-value">${(tc/ti*100).toFixed(2)}%</div><div class="kpi-foot">Across all queries</div></div>
     <div class="card kpi-card"><div class="kpi-label">Best Month</div><div class="kpi-value">${bestM.clicks}</div><div class="kpi-foot">${bestM.month} — record high</div></div>`;
 
@@ -1739,7 +1706,6 @@ function init(){
   attachSort('movementTable', ()=>DATA.keywordMovement, renderMovementTable);
   attachSort('trafficKwTable', ()=>DATA.topTrafficKeywords, renderTrafficKwTable);
   attachSort('qwTable', ()=>DATA.quickWins, renderQuickWins);
-  attachSort('backlinkTable', ()=>DATA.backlinkTargets, renderBacklinks);
   window.addEventListener('resize', ()=>{ clearTimeout(window._rt); window._rt=setTimeout(renderCharts,200); });
 }
 document.addEventListener('DOMContentLoaded', init);
