@@ -379,7 +379,7 @@ footer .ft-row b{color:var(--text-soft);}
     <section id="overview">
       <div class="section-head">
         <div><div class="eyebrow">Executive Summary</div><h2>Where things stand</h2></div>
-        <div class="section-tag">Source: SEMrush Organic Research exports · Mar–May 2026</div>
+        <div class="section-tag">Source: Semrush, Search Console, GA4 and Shopify · Mar–Dec 2026</div>
       </div>
 
       <div class="card exec-card" style="margin-bottom:18px;">
@@ -418,11 +418,6 @@ footer .ft-row b{color:var(--text-soft);}
         <canvas id="distChart" height="80"></canvas>
         <div class="legend-row" id="distLegend"></div>
       </div>
-      <div class="dim-row">
-        <span class="dim-chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="6" width="20" height="14" rx="2"/></svg>Device split — needs GA4</span>
-        <span class="dim-chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/></svg>Country split — needs GSC</span>
-        <span class="dim-chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12h18M3 6h18M3 18h18"/></svg>Traffic source mix — needs GA4</span>
-      </div>
     </section>
 
     <!-- ===================== RANKINGS ===================== -->
@@ -432,23 +427,29 @@ footer .ft-row b{color:var(--text-soft);}
         <div class="search-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4-4"/></svg><input id="kwSearch" placeholder="Filter keywords…"></div>
       </div>
 
-      <b style="font-family:var(--font-display); font-size:14px;">Ranking position movement — March → May baseline</b>
+      <b style="font-family:var(--font-display); font-size:14px;">Ranking position movement — March → June (latest monthly keyword export)</b>
       <div class="table-wrap" style="margin-top:10px; margin-bottom:22px;">
         <table id="movementTable">
           <thead><tr>
-            <th data-k="kw">Keyword</th><th class="num" data-k="mar">Mar</th><th class="num" data-k="apr">Apr</th><th class="num" data-k="may">May</th>
+            <th data-k="kw">Keyword</th><th class="num" data-k="mar">Mar</th><th class="num" data-k="apr">Apr</th><th class="num" data-k="may">May</th><th class="num" data-k="jun">Jun</th>
             <th class="num" data-k="vol">Volume</th><th data-k="change">Movement</th><th>Verdict</th>
           </tr></thead>
           <tbody></tbody>
         </table>
       </div>
 
-      <div class="card flag-card" style="margin-bottom:22px;">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 9v4M12 17h.01"/><path d="M10.3 3.9L1.8 18a2 2 0 001.7 3h17a2 2 0 001.7-3L13.7 3.9a2 2 0 00-3.4 0z"/></svg>
-        <div><b>Highest-leverage gap: "bmw carbon fiber parts"</b><p>260 monthly search volume, targeted at /collections/bmw, and still not ranking (NR) across all three months. No content currently competes for this term — it's the clearest "build new content" opportunity on the site.</p></div>
+      <b style="font-family:var(--font-display); font-size:14px;">Live positions — Semrush, Dec 8, 2026 (US, desktop)</b>
+      <p style="font-size:12px;color:var(--text-faint);margin:4px 0 0;">Keywords in the top 100 by traffic, read from the live Organic Rankings report. Best position per keyword. 'lamborghini urus body kit' is still on page 6.</p>
+      <div class="table-wrap" style="margin-top:10px; margin-bottom:22px;">
+        <table id="liveKwTable"><thead><tr><th>Keyword</th><th class="num">Position</th><th class="num">Est. traffic</th><th class="num">Volume</th></tr></thead><tbody></tbody></table>
       </div>
 
-      <b style="font-family:var(--font-display); font-size:14px;">Top traffic-driving keywords — May 2026</b>
+      <div class="card flag-card" style="margin-bottom:22px;">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 9v4M12 17h.01"/><path d="M10.3 3.9L1.8 18a2 2 0 001.7 3h17a2 2 0 001.7-3L13.7 3.9a2 2 0 00-3.4 0z"/></svg>
+        <div><b>Highest-leverage gap: "bmw carbon fiber parts"</b><p>260 monthly search volume, targeted at /collections/bmw, and still not ranking (NR) in any monthly export. No content currently competes for this term — it's the clearest "build new content" opportunity on the site.</p></div>
+      </div>
+
+      <b style="font-family:var(--font-display); font-size:14px;">Top traffic-driving keywords — Oct 2026</b>
       <div class="table-wrap" style="margin-top:10px;">
         <table id="trafficKwTable">
           <thead><tr>
@@ -514,7 +515,7 @@ footer .ft-row b{color:var(--text-soft);}
 
       <div class="card flag-card" style="margin-bottom:16px;">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 9v4M12 17h.01"/><path d="M10.3 3.9L1.8 18a2 2 0 001.7 3h17a2 2 0 001.7-3L13.7 3.9a2 2 0 00-3.4 0z"/></svg>
-        <div><b>AI bots blocked — 8 crawlers, 1 page each</b><p>Includes Googlebot, Google-Extended, ChatGPT-User, OAI-SearchBot, Perplexity and Claude crawlers. This is the robots.txt unblocking task already in progress for June — confirming the fix clears this flag on the next audit.</p></div>
+        <div><b>AI bots blocked — 8 crawlers, 1 page each</b><p>Includes Googlebot, Google-Extended, ChatGPT-User, OAI-SearchBot, Perplexity and Claude crawlers. This comes from the Jun 1 audit. The Nov 16 Search Console export still lists 230 pages blocked by robots.txt, so confirm the fix once a new audit runs.</p></div>
       </div>
 
       <b style="font-family:var(--font-display); font-size:14px;">AI bots currently blocked</b>
@@ -527,7 +528,7 @@ footer .ft-row b{color:var(--text-soft);}
     <section id="backlinks">
       <div class="section-head">
         <div><div class="eyebrow">Backlinks &amp; Authority</div><h2>20 outreach targets identified — 0 acquired so far</h2>
-        <p>Referring domains have been flat at 0 since the March baseline. Outreach to the Critical and High priority tier is the next unlock for Authority Score.</p></div>
+        <p>No target has linked back yet, and the five emails sent in July are unanswered. Authority Score is still 8, held down by the spam links Semrush now counts (see the backlink cards below).</p></div>
       </div>
       <div class="grid kpi-grid" style="grid-template-columns:repeat(4,1fr); margin-bottom:16px;" id="backlinkStats"></div>
       <div class="grid two-col" style="margin-bottom:16px;">
@@ -723,7 +724,7 @@ footer .ft-row b{color:var(--text-soft);}
     <footer>
       <div class="ft-row">
         <span><b>Euro Auto Design</b> × Skill Bridge SEO — confidential client report</span>
-        <span>Data sources: SEMrush (Mar–Oct 2026 monthly; Sep–Oct read from the Semrush site on Nov 19), Google Search Console (Mar 1–Oct 31; Coverage Nov 16), Shopify (Mar 1–Nov 30, last non-direct click attribution), PageSpeed (Nov 19) · Sheikh, Skill Bridge</span>
+        <span>Data sources: SEMrush (Mar–Oct 2026 monthly; Sep–Oct read from the Semrush site on Nov 19), Google Search Console (Mar 1–Oct 31; Coverage Nov 16), Shopify (Mar 1–Nov 30, last non-direct click attribution), GA4 organic landing pages (Mar 1–Nov 30), live Semrush backlinks and rankings (Dec 8), PageSpeed (Nov 19) · Sheikh, Skill Bridge</span>
         <span id="genDate"></span>
       </div>
     </footer>
@@ -894,6 +895,7 @@ const DATA = {
     {domain:"eleronlights.com",         comKw:11, seKw:381,  level:"9%"},
     {domain:"cencalmotorsport.com",     comKw:18, seKw:1200, level:"6%"}
   ],
+  liveKw:[{"kw":"euroauto","pos":1,"traffic":248,"vol":"1,000"},{"kw":"f90 m5 m4 style hood","pos":2,"traffic":11,"vol":"170"},{"kw":"euro auto design","pos":2,"traffic":7,"vol":"170"},{"kw":"euro auto design reviews","pos":5,"traffic":17,"vol":"90"},{"kw":"snake eyes bmw","pos":9,"traffic":7,"vol":"170"},{"kw":"bmw snake eyes","pos":8,"traffic":5,"vol":"140"},{"kw":"bmw snake eyes headlights","pos":10,"traffic":4,"vol":"110"},{"kw":"f80 snake eyes","pos":3,"traffic":1,"vol":"50"},{"kw":"f82 snake eyes","pos":8,"traffic":1,"vol":"40"},{"kw":"amg carbon fiber license plate frame","pos":4,"traffic":1,"vol":"50"},{"kw":"wet carbon fiber vs dry","pos":21,"traffic":0,"vol":"140"},{"kw":"lamborghini urus body kit","pos":56,"traffic":0,"vol":"170"}],
   keywordMovement:[
     {kw:"euro auto design",                   mar:1,   apr:1,   may:1,   jun:1,   change:0,    vol:140,  verdict:"Holding #1 — brand term"},
     {kw:"euroauto",                           mar:1,   apr:1,   may:1,   jun:1,   change:0,    vol:880,  verdict:"Holding #1 — brand term"},
@@ -1101,7 +1103,7 @@ const DATA = {
     {title:"Warranty terms undefined", detail:"The site references a manufacturer's warranty but doesn't publish a duration or coverage terms anywhere — needed before the warranty FAQ can go live."}
   ],
   dataRoadmap:[
-        {title:"Competitor Keyword Gap", note:"Side-by-side keyword gap vs bimmertrend.com and yourcarbonsource.com (top competitors) will populate once a SEMrush Keyword Gap export is shared.", needs:"SEMrush Keyword Gap export"},
+        {title:"Competitor Keyword Gap", note:"Side-by-side keyword gap vs bimmertrend.com and westcoasteuros.com (top competitors) will populate once a SEMrush Keyword Gap export is shared.", needs:"SEMrush Keyword Gap export"},
     {title:"Site Audit re-run", note:"The technical audit, AI-bot flags and crawl counts are still from the Jun 1 SEMrush Site Audit. A fresh audit will update them.", needs:"New SEMrush Site Audit overview"},
     {title:"Traffic Share % (Aug)", note:"The August SEMrush export did not include traffic share, so Aug shows a dash. Jun 15%, Jul 18%, Sep 7% and Oct 10% are from SEMrush.", needs:"SEMrush Compare Domains or Traffic Share %"},
     {title:"Backlink Growth Trend", note:"Month-by-month referring domain growth chart will populate once SEMrush Backlink Analytics historical export is provided.", needs:"SEMrush Backlink Analytics export"},
@@ -1364,10 +1366,12 @@ function renderMovementTable(filter=''){
       : r.change<0 ? `<span class="move-down">▼ ${r.change}</span>`
       : `<span class="move-flat">● flat</span>`;
     return `<tr>
-      <td>${r.kw}</td><td class="num">${posBadge(r.mar)}</td><td class="num">${posBadge(r.apr)}</td><td class="num">${posBadge(r.may)}</td>
+      <td>${r.kw}</td><td class="num">${posBadge(r.mar)}</td><td class="num">${posBadge(r.apr)}</td><td class="num">${posBadge(r.may)}</td><td class="num">${posBadge(r.jun)}</td>
       <td class="num mono">${fmt(r.vol)}</td><td>${moveHtml}</td><td style="color:var(--text-soft)">${r.verdict}</td>
     </tr>`;
-  }).join('') || `<tr><td colspan="7" style="text-align:center; color:var(--text-faint); padding:24px;">No keywords match "${filter}"</td></tr>`;
+  }).join('') || `<tr><td colspan="8" style="text-align:center; color:var(--text-faint); padding:24px;">No keywords match "${filter}"</td></tr>`;
+  const lb=document.querySelector('#liveKwTable tbody');
+  if(lb) lb.innerHTML = DATA.liveKw.map(r=>`<tr><td>${r.kw}</td><td class="num">${posBadge(r.pos)}</td><td class="num mono">${r.traffic}</td><td class="num mono">${r.vol}</td></tr>`).join('');
 }
 
 function renderTrafficKwTable(filter=''){
@@ -1401,8 +1405,8 @@ function renderBacklinks(){
   const critical = DATA.backlinkTargets.filter(b=>b.p==='CRITICAL').length;
   const rd = DATA.kpi.referringDomains[currentMonth];
   document.getElementById('backlinkStats').innerHTML = `
-    <div class="card kpi-card"><div class="kpi-label">Total Backlinks (latest)</div><div class="kpi-value">${DATA.kpi.backlinksTotal[currentMonth]!==null?DATA.kpi.backlinksTotal[currentMonth]:"5.3K (live Dec 8)"}</div><div class="kpi-foot">Was 722 at the Sep 22 report; jump not yet explained</div></div>
-    <div class="card kpi-card"><div class="kpi-label">Referring Domains (latest)</div><div class="kpi-value">${rd!==null?rd:"3.2K (live Dec 8)"}</div><div class="kpi-foot">⚠ Was 224 at Sep 22; likely PBN spam, check against disavow file</div></div>
+    <div class="card kpi-card"><div class="kpi-label">Total Backlinks (latest)</div><div class="kpi-value">${DATA.kpi.backlinksTotal[currentMonth]!==null?DATA.kpi.backlinksTotal[currentMonth]:"5.3K (live Dec 8)"}</div><div class="kpi-foot">Was 722 at the Sep 22 report; the jump is spam</div></div>
+    <div class="card kpi-card"><div class="kpi-label">Referring Domains (latest)</div><div class="kpi-value">${rd!==null?rd:"3.2K (live Dec 8)"}</div><div class="kpi-foot">⚠ Was 224 at Sep 22; 99% have authority 0–10</div></div>
     <div class="card kpi-card"><div class="kpi-label">Outreach Targets</div><div class="kpi-value">${total}</div><div class="kpi-foot">${critical} Critical priority pending</div></div>
     <div class="card kpi-card"><div class="kpi-label">Authority Score</div><div class="kpi-value">${DATA.kpi.authorityScore[currentMonth]}</div><div class="kpi-foot">Still 8 — quality links needed</div></div>
   `;
@@ -1604,7 +1608,7 @@ function renderRevenue(){
 
   document.querySelector('#channelTable tbody').innerHTML = r.channels.map(c=>`
     <tr><td>${c.name}</td><td class="num mono">${c.sessions==null?'—':fmt(c.sessions)}</td>
-    <td class="num mono">$${fmt(c.sales)}</td><td class="num mono">${c.orders||'—'}</td></tr>`).join('');
+    <td class="num mono">$${fmt(c.sales)}</td><td class="num mono">${c.orders?fmt(c.orders):'—'}</td></tr>`).join('');
 }
 
 /* ============================================================
