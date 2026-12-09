@@ -483,7 +483,7 @@ footer .ft-row b{color:var(--text-soft);}
     <!-- ===================== TECHNICAL SEO ===================== -->
     <section id="technical">
       <div class="section-head">
-        <div><div class="eyebrow">Technical SEO</div><h2>Site Audit — SEMrush, June 1, 2026</h2></div>
+        <div><div class="eyebrow">Technical SEO</div><h2>Site Audit — SEMrush, December 9, 2026</h2></div>
         <div class="section-tag">100 pages crawled</div>
       </div>
 
@@ -516,12 +516,7 @@ footer .ft-row b{color:var(--text-soft);}
 
       <div class="card flag-card" style="margin-bottom:16px;">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 9v4M12 17h.01"/><path d="M10.3 3.9L1.8 18a2 2 0 001.7 3h17a2 2 0 001.7-3L13.7 3.9a2 2 0 00-3.4 0z"/></svg>
-        <div><b>AI bots blocked — 8 crawlers, 1 page each</b><p>Includes Googlebot, Google-Extended, ChatGPT-User, OAI-SearchBot, Perplexity and Claude crawlers. This comes from the Jun 1 audit. The Nov 16 Search Console export still lists 230 pages blocked by robots.txt, so confirm the fix once a new audit runs.</p></div>
-      </div>
-
-      <b style="font-family:var(--font-display); font-size:14px;">AI bots currently blocked</b>
-      <div class="table-wrap" style="margin-top:10px;">
-        <table id="botsTable"><thead><tr><th>Bot</th><th class="num">Blocked Pages</th></tr></thead><tbody></tbody></table>
+        <div><b>AI Search Health: 19 issues, 16 pages blocked</b><p>The Dec 9 audit flags 16 pages as blocked for AI search crawlers and 90 pages with links that have no anchor text. The 8 crawlers listed in the June audit were not re-read this time. The Nov 16 Search Console export still lists 230 pages blocked by robots.txt.</p></div>
       </div>
     </section>
 
@@ -538,7 +533,7 @@ footer .ft-row b{color:var(--text-soft);}
           <div id="tldBreakdown" style="margin-top:14px; display:flex; flex-direction:column; gap:10px;"></div>
         </div>
         <div class="card">
-          <b style="font-family:var(--font-display); font-size:14px;">Referring domains by country (top 4)</b>
+          <b style="font-family:var(--font-display); font-size:14px;">Referring domains by country (% of total, top 4)</b>
           <div id="nicheBreakdown" style="margin-top:14px; display:flex; flex-direction:column; gap:10px;"></div>
         </div>
       </div>
@@ -938,27 +933,22 @@ const DATA = {
     {kw:"bmw carbon fiber spoiler", pos:5, vol:140, potential:"~14/mo at #3", url:"/products/od-b-style-carbon-fiber-spoiler-g87-m2", priority:"Low"}
   ],
   technicalSEO:{
-    auditDate:"June 1, 2026", siteHealth:89, aiSearchHealth:84,
+    auditDate:"December 9, 2026", siteHealth:92, aiSearchHealth:84,
     psiDate:"Nov 19, 2026",
     mobilePerf:54, accessibility:91, seoScore:100, agenticBrowsing:"3/4",
     cwv:{status:"Passed", lcp:1.3, inp:137, cls:0.02, fcp:1.1, ttfb:0.6},
     labMetrics:{fcp:2.8, lcp:15.8, tbt:310, cls:0, speedIndex:14.7},
-    crawled:{total:100, healthy:8, haveIssues:89, broken:1, redirect:1, blocked:1},
-    errors:2, warnings:529,
+    crawled:{total:100, haveIssues:88, other:12, broken:0},
+    errors:0, warnings:310,
     gscIndex:{indexed:1068, notIndexed:681},
     topIssues:[
-      {issue:"Pages with overly long title tags",    status:"Warning", count:36},
-      {issue:"Pages with low text-to-HTML ratio",    status:"Warning", count:89},
-      {issue:"Page returning a 4XX status code",     status:"Error",   count:1},
+      {issue:"Pages with overly long title tags",    status:"Warning", count:33},
+      {issue:"Pages with low text-to-HTML ratio",    status:"Warning", count:88},
       {issue:"Pages missing meta descriptions",      status:"Warning", count:9},
-      {issue:"Unminified JavaScript / CSS files",    status:"Warning", count:305},
-      {issue:"GSC: Crawled — not indexed",           status:"Error",   count:113},
-      {issue:"GSC: 404 Not Found",                   status:"Error",   count:169}
-    ],
-    aiBotsBlocked:[
-      {bot:"ChatGPT-User", pages:1},{bot:"OAI-SearchBot", pages:1},{bot:"Googlebot", pages:1},
-      {bot:"Google-Extended", pages:1},{bot:"PerplexityBot", pages:1},{bot:"Perplexity-User", pages:1},
-      {bot:"Claude-User", pages:1},{bot:"Claude-SearchBot", pages:1}
+      {issue:"Content not optimized (AI Search)",    status:"Notice",  count:19},
+      {issue:"Links with no anchor text (AI Search)", status:"Notice", count:90},
+      {issue:"GSC: Crawled — not indexed (Nov 16)",  status:"Error",   count:113},
+      {issue:"GSC: 404 Not Found (Nov 16)",          status:"Error",   count:169}
     ]
   },
   /* Live backlinks as of Jun 2026 — from SEMrush Domain Overview */
@@ -1084,7 +1074,6 @@ const DATA = {
   ],
   dataRoadmap:[
         {title:"Competitor Keyword Gap", note:"Side-by-side keyword gap vs bimmertrend.com and westcoasteuros.com (top competitors) will populate once a SEMrush Keyword Gap export is shared.", needs:"SEMrush Keyword Gap export"},
-    {title:"Site Audit re-run", note:"The technical audit, AI-bot flags and crawl counts are still from the Jun 1 SEMrush Site Audit. A fresh audit will update them.", needs:"New SEMrush Site Audit overview"},
     {title:"Traffic Share % (Aug)", note:"The August SEMrush export did not include traffic share, so Aug shows a dash. Jun 15%, Jul 18%, Sep 7%, Oct 10% and Nov 3% are from SEMrush.", needs:"SEMrush Compare Domains or Traffic Share %"},
     {title:"Backlink Growth Trend", note:"Month-by-month referring domain growth chart will populate once SEMrush Backlink Analytics historical export is provided.", needs:"SEMrush Backlink Analytics export"},
     {title:"Authority Score History", note:"Authority score trend line will populate once monthly Domain Overview exports are added — currently shows flat at 8.", needs:"Monthly Domain Overview exports"},
@@ -1276,8 +1265,8 @@ function renderCharts(){
   const cw = DATA.technicalSEO.crawled;
   charts.crawl = new Chart(document.getElementById('crawlChart'), {
     type:'doughnut',
-    data:{ labels:['Healthy','Have issues','Broken','Redirect','Blocked'],
-      datasets:[{data:[cw.healthy,cw.haveIssues,cw.broken,cw.redirect,cw.blocked], backgroundColor:[green,amber,red,blue,ink], borderWidth:0}] },
+    data:{ labels:['Have issues','No issues, redirects or blocked'],
+      datasets:[{data:[cw.haveIssues,cw.other], backgroundColor:[amber,green], borderWidth:0}] },
     options:{ responsive:true, cutout:'62%', plugins:{legend:{position:'bottom', labels:{boxWidth:10,boxHeight:10,usePointStyle:true}}} }
   });
 
@@ -1368,9 +1357,6 @@ function renderTechTables(){
   document.querySelector('#issuesTable tbody').innerHTML = DATA.technicalSEO.topIssues.map(i=>`
     <tr><td>${i.issue}</td><td><span class="badge ${i.status==='Error'?'high':'medium'}">${i.status}</span></td>
     <td class="num mono">${i.count}</td></tr>`).join('');
-  document.querySelector('#botsTable tbody').innerHTML = DATA.technicalSEO.aiBotsBlocked.map(b=>`
-    <tr><td>${b.bot}${b.bot==='Googlebot'?' <span class="badge high" style="margin-left:6px;">priority</span>':''}</td>
-    <td class="num mono">${b.pages}</td></tr>`).join('');
 }
 
 function renderBacklinks(){
@@ -1381,15 +1367,15 @@ function renderBacklinks(){
     <div class="card kpi-card"><div class="kpi-label">Pointing to Homepage</div><div class="kpi-value">${b.toHomepage}</div><div class="kpi-foot">${b.follow}</div></div>
     <div class="card kpi-card"><div class="kpi-label">Authority Score</div><div class="kpi-value">${DATA.kpi.authorityScore[currentMonth]}</div><div class="kpi-foot">Still 8, held down by the spam links</div></div>
   `;
-  const bars = (arr, id)=>{
+  const bars = (arr, id, u='')=>{
     const mx = Math.max(...arr.map(x=>x.c));
     document.getElementById(id).innerHTML = arr.map(x=>`
       <div>
-        <div style="display:flex; justify-content:space-between; font-size:12px; margin-bottom:5px;"><span>${x.n}</span><span class="mono" style="color:var(--text-faint);">${x.c}</span></div>
+        <div style="display:flex; justify-content:space-between; font-size:12px; margin-bottom:5px;"><span>${x.n}</span><span class="mono" style="color:var(--text-faint);">${x.c}${u}</span></div>
         <div style="height:6px; border-radius:99px; background:var(--surface-2); overflow:hidden;"><div style="height:100%; width:${(x.c/mx)*100}%; background:var(--gold-500); border-radius:99px;"></div></div>
       </div>`).join('');
   };
-  bars(b.tld,'tldBreakdown'); bars(b.country,'nicheBreakdown');
+  bars(b.tld,'tldBreakdown'); bars(b.country,'nicheBreakdown','%');
 }
 
 function renderTimeline(){
