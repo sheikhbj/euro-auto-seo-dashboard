@@ -1033,7 +1033,7 @@ const DATA = {
       "GSC October: 825 clicks / 49,144 impressions / 1.68% CTR; homepage earned 105 clicks at 3.97% CTR",
       "Index coverage (Nov 16 export): 1,068 indexed, 681 not indexed, down from 1,210; crawled-not-indexed fell from 426 to 113",
       "PageSpeed Nov 19: mobile lab score 54 (39 in September); real-user Core Web Vitals pass",
-      "Semrush live view on Nov 18 shows traffic 79 and 634 keywords, so the downward trend has continued into November"
+      "Semrush live view swung from 79 traffic on Nov 18 to 354 on Dec 8 (660 US keywords), so wait for the monthly November figure before calling a trend"
     ]}
   ],
   keyFindings:[
@@ -1042,10 +1042,10 @@ const DATA = {
     {type:"strength", label:"Strength", text:"Brand demand is steady: 'euro auto design' brings 112 SEMrush visits a month in Aug, Sep and Oct, and the homepage earned 105 GSC clicks at 3.97% CTR in October."},
     {type:"weakness", label:"Weakness", text:"Non-branded traffic collapsed. SEMrush shows about 169 non-branded visits in August, 55 in September and 56 in October, while branded stayed at 112. The product and content pages that grew in August have lost visibility."},
     {type:"weakness", label:"Weakness", text:"Search Console impressions fell 24% from August (64,631) to October (49,144) and clicks from 922 to 825. Merchant listings collapsed from 1,823 impressions in August to 125 in October. The product feed needs checking in Merchant Center."},
-    {type:"weakness", label:"Weakness", text:"The live Semrush view on Nov 18 shows traffic of 79 (-53%) and 634 keywords, so the decline has continued into November."},
+    {type:"weakness", label:"Weakness", text:"The live Semrush view is unstable: 79 traffic on Nov 18, then 354 on Dec 8 with 660 US keywords. Brand search ('euroauto', 248 of the 354) now makes up most of it, so non-branded traffic is still weak. The monthly November figure will settle it."},
     {type:"opportunity", label:"Opportunity", text:"'bmw snake eyes' and 'snake eyes bmw' still rank at the top of the results and in SERP features but convert few impressions to clicks. Title and meta testing on that product page is the quickest click gain."},
     {type:"opportunity", label:"Opportunity", text:"The homepage PageSpeed run lists one Klaviyo popup image of about 1 MB, shown at 745px but uploaded at 3277px. Replacing it is the largest single image saving and likely helps the 15.8s lab LCP."},
-    {type:"weakness", label:"Weakness", text:"Semrush now shows 4.9K backlinks and 2.8K referring domains, against 722 and 224 at the Sep 22 report. The cause is not confirmed, but it looks like spam links. The five outreach targets have still not replied."},
+    {type:"weakness", label:"Weakness", text:"Semrush on Dec 8 shows 5.3K backlinks and 3.2K referring domains, against 722 and 224 at the Sep 22 report. It is spam: 99% of the domains have authority 0–10, about 41% sit on .shop, .website and .site (1,305 domains), 2,853 point at the homepage, and the anchors read like 'high quality do…ks online cheap' and 'boost search ra…ority backlinks'. Most come from Singapore and Moldova. The disavow file needs another pass. The five outreach targets have still not replied."},
     {type:"strength", label:"Strength", text:"Orders from a Google referrer rose from 100 in March to 189 in November, and sales from $49K to $72K (peak $81K in October). Paid and organic are mixed in that figure, so it does not prove organic growth, but total sales have not followed the August to October dip in Semrush traffic."},
     {type:"weakness", label:"Weakness", text:"Google organic revenue is small and uneven. March was $16.8K from 5 orders. From April to November it ran between about $1.3K and $3.3K a month (June was negative after a refund), with 2 to 5 orders most months. November was the best month for orders, with 12, even though Semrush traffic fell."},
     {type:"opportunity", label:"Opportunity", text:"Google organic brought $37,531 from 53 orders (Mar–Nov), up from $13,847 and 29 orders in the prior period, with sessions doubling to 12,300. Google Ads brought about $719K, so organic is under 4% of store revenue. Product and collection pages that rank are worth far more than their traffic suggests: organic orders average about $708."}
@@ -1055,7 +1055,7 @@ const DATA = {
       "Check the product feed in Google Merchant Center: merchant listing impressions fell from 1,823 (Aug) to 125 (Oct)",
       "Replace the oversized Klaviyo popup image (about 1 MB, 3277px shown at 745px) and recompress product images; PageSpeed flags 1,216 KiB of image savings",
       "Rewrite title and meta for the 'bmw snake eyes' product page to lift CTR",
-      "Audit the new backlinks in Semrush (4.9K total) and extend the disavow file if they are spam"
+      "Extend the disavow file with the spam cluster Semrush now shows (3.2K referring domains, mostly .shop, .website and .site)"
     ]},
     mediumPriority:{window:"30–60 days", items:[
       "Rebuild non-branded visibility: review the f90 M5 blue DRL, G82 M4 steering wheel backplate and F90 M5 hood pages, which led August traffic",
@@ -1072,7 +1072,7 @@ const DATA = {
   },
   dataQualityFlags:[
     {title:"PageSpeed field data is origin-level", detail:"The Nov 19 run had insufficient real-user data for the homepage URL, so the Core Web Vitals shown are for the whole origin. Lab scores are for the homepage only."},
-    {title:"Backlink counts have no monthly history", detail:"Semrush backlink totals are live, not monthly. The Sep and Oct values are blank; live Nov 18 shows 4.9K backlinks and 2.8K referring domains."},
+    {title:"Backlink counts have no monthly history", detail:"Semrush backlink totals are live, not monthly. The Sep and Oct values are blank; live Dec 8 shows 5.3K backlinks and 3.2K referring domains."},
     {title:"Business address conflict", detail:"FAQ page lists Orange County, CA; footer/policy pages list Sacramento, CA. Must resolve to one verified address before any citation or directory submissions."},
     {title:"Warranty terms undefined", detail:"The site references a manufacturer's warranty but doesn't publish a duration or coverage terms anywhere — needed before the warranty FAQ can go live."}
   ],
@@ -1146,7 +1146,7 @@ function renderKPIs(){
     {key:'share', label:'Traffic Share', val:k.trafficShare[i]!==null ? k.trafficShare[i]+'%' : '—', mom:(k.trafficShare[i]!==null&&k.trafficShare[prev]!==null)?k.trafficShare[i]-k.trafficShare[prev]:null, base:(k.trafficShare[i]!==null&&k.trafficShare[0]!==null)?k.trafficShare[i]-k.trafficShare[0]:null, baseLabel:'pp vs Mar baseline', suffix:'pp'},
     {key:'cost', label:'Traffic Cost Value', val:k.trafficCost[i]!==null ? '$'+k.trafficCost[i] : '—', mom:k.trafficCost[i]-k.trafficCost[prev], base:k.trafficCost[i]-k.trafficCost[0], baseLabel:'vs Mar baseline', prefix:'$'},
     {key:'authority', label:'Authority Score', val:k.authorityScore[i], mom:k.authorityScore[i]-k.authorityScore[prev], base:k.authorityScore[i]-k.authorityScore[0], baseLabel:'vs Mar baseline', flatWarn:true},
-    {key:'links', label:'Referring Domains', val:k.referringDomains[i]!==null ? k.referringDomains[i] : '—', mom:(k.referringDomains[i]!==null&&k.referringDomains[prev]!==null)?k.referringDomains[i]-k.referringDomains[prev]:null, base:(k.referringDomains[i]!==null)?k.referringDomains[i]-k.referringDomains[0]:null, baseLabel:'not in monthly SEMrush export — live Nov 18: 2.8K', flatWarn:true}
+    {key:'links', label:'Referring Domains', val:k.referringDomains[i]!==null ? k.referringDomains[i] : '—', mom:(k.referringDomains[i]!==null&&k.referringDomains[prev]!==null)?k.referringDomains[i]-k.referringDomains[prev]:null, base:(k.referringDomains[i]!==null)?k.referringDomains[i]-k.referringDomains[0]:null, baseLabel:'not in monthly SEMrush export — live Dec 8: 3.2K', flatWarn:true}
   ];
   document.getElementById('kpiGrid').innerHTML = cards.map(c=>{
     const momChip = c.flatWarn && c.mom===0 ? `<span class="chip warn">⚠ action needed</span>` : chip(c.suffix? c.mom : (typeof c.val==='string' && c.val.includes('%') ? c.mom : c.mom), c.suffix||'');
@@ -1165,8 +1165,8 @@ function renderExec(){
     `Over <b>8 months (March – October 2026)</b>, Euro Auto Design's organic footprint grew <b>from 106 to 638 keywords</b>, with a peak of 686 in September. `
     + `Estimated traffic peaked at <b>281 in August</b> and has since settled at <b>167 in September and 168 in October</b>. Brand traffic is steady at 112 a month, so the fall is all <b>non-branded</b> (about 169 in August, 56 in October). `
     + `Search Console tells the same story: clicks eased from 922 in August to <b>825 in October</b> and impressions fell 24%. Index health improved: <b>1,068 pages indexed</b> and not-indexed pages down from 1,210 to <b>681</b>. `
-    + `Real-user Core Web Vitals <b>pass</b>, and the mobile lab score recovered from 39 to <b>54</b>. The live Semrush view on Nov 18 shows traffic of 79, so November is weaker still. `
-    + `Semrush backlinks have jumped to 4.9K, which needs checking for spam. The 5 outreach targets have not replied. `
+    + `Real-user Core Web Vitals <b>pass</b>, and the mobile lab score recovered from 39 to <b>54</b>. The live Semrush view moved from 79 on Nov 18 to 354 on Dec 8, so the November reading is not settled. `
+    + `Semrush backlinks have jumped to 5.3K, and the new links are spam. The 5 outreach targets have not replied. `
     + `On Shopify, Google organic brought <b>$37,531 from 53 orders between March and November</b>, against $13,847 and 29 orders in the previous period, but Google Ads still carries about 73% of revenue.`;
   document.getElementById('execStats').innerHTML = `
     <div class="exec-stat"><b>168</b><span>Oct traffic (flat vs Sep)</span></div>
@@ -1378,8 +1378,8 @@ function renderBacklinks(){
   const critical = DATA.backlinkTargets.filter(b=>b.p==='CRITICAL').length;
   const rd = DATA.kpi.referringDomains[currentMonth];
   document.getElementById('backlinkStats').innerHTML = `
-    <div class="card kpi-card"><div class="kpi-label">Total Backlinks (latest)</div><div class="kpi-value">${DATA.kpi.backlinksTotal[currentMonth]!==null?DATA.kpi.backlinksTotal[currentMonth]:"4.9K (live Nov 18)"}</div><div class="kpi-foot">Was 722 at the Sep 22 report; jump not yet explained</div></div>
-    <div class="card kpi-card"><div class="kpi-label">Referring Domains (latest)</div><div class="kpi-value">${rd!==null?rd:"2.8K (live Nov 18)"}</div><div class="kpi-foot">⚠ Was 224 at Sep 22; likely PBN spam, check against disavow file</div></div>
+    <div class="card kpi-card"><div class="kpi-label">Total Backlinks (latest)</div><div class="kpi-value">${DATA.kpi.backlinksTotal[currentMonth]!==null?DATA.kpi.backlinksTotal[currentMonth]:"5.3K (live Dec 8)"}</div><div class="kpi-foot">Was 722 at the Sep 22 report; jump not yet explained</div></div>
+    <div class="card kpi-card"><div class="kpi-label">Referring Domains (latest)</div><div class="kpi-value">${rd!==null?rd:"3.2K (live Dec 8)"}</div><div class="kpi-foot">⚠ Was 224 at Sep 22; likely PBN spam, check against disavow file</div></div>
     <div class="card kpi-card"><div class="kpi-label">Outreach Targets</div><div class="kpi-value">${total}</div><div class="kpi-foot">${critical} Critical priority pending</div></div>
     <div class="card kpi-card"><div class="kpi-label">Authority Score</div><div class="kpi-value">${DATA.kpi.authorityScore[currentMonth]}</div><div class="kpi-foot">Still 8 — quality links needed</div></div>
   `;
