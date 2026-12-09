@@ -361,7 +361,7 @@ footer .ft-row b{color:var(--text-soft);}
     <div class="topbar">
       <div>
         <h1>SEO Performance Dashboard</h1>
-        <div class="sub">euroautodesign.com · Shopify · March – October 2026 · Updated Nov 19, 2026</div>
+        <div class="sub">euroautodesign.com · Shopify · March – October 2026 (Shopify to Nov 30) · Updated Dec 9, 2026</div>
       </div>
       <div class="period-pills" id="periodPills">
         <button class="period-pill" data-m="0">MAR</button>
@@ -642,15 +642,20 @@ footer .ft-row b{color:var(--text-soft);}
     <section id="revenue">
       <div class="section-head">
         <div><div class="eyebrow">Revenue &amp; Orders</div><h2>Shopify channel performance</h2>
-        <p>Mar–Jun 2026 confirmed. Google organic contributed $20,894 from 22 orders (AOV $950). July to October Shopify exports are pending.</p></div>
+        <p>Shopify, 1 March to 30 November 2026. Google organic brought $37,531 from 53 orders, up from $13,847 and 29 orders in the previous period. Google Ads still drives most of the revenue: about $719K of the $990K total.</p></div>
         <div class="section-tag">Shopify Analytics export</div>
       </div>
 
       <div class="grid kpi-grid" style="grid-template-columns:repeat(4,1fr); margin-bottom:16px;" id="revenueKpiGrid"></div>
 
+      <div class="card chart-card" style="margin-bottom:16px;">
+          <b style="font-family:var(--font-display);font-size:14px;">Store orders and order value by month — all channels</b>
+          <canvas id="storeMonthlyChart" height="90"></canvas>
+          <p style="font-size:12px;color:var(--muted,#6b7280);margin-top:8px;">From the Shopify orders export (2,471 orders). Order value is before refunds. A monthly split for Google organic alone needs a month-grouped export.</p>
+        </div>
       <div class="grid two-col" style="margin-bottom:16px;">
         <div class="card chart-card">
-          <b style="font-family:var(--font-display);font-size:14px;">Revenue by channel — 90-day period</b>
+          <b style="font-family:var(--font-display);font-size:14px;">Revenue by channel — Mar to Nov 2026</b>
           <canvas id="revenueChart" height="160"></canvas>
         </div>
         <div class="card">
@@ -663,7 +668,7 @@ footer .ft-row b{color:var(--text-soft);}
           </div>
           <div class="flag-card" style="margin-top:14px;">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 9v4M12 17h.01"/><path d="M10.3 3.9L1.8 18a2 2 0 001.7 3h17a2 2 0 001.7-3L13.7 3.9a2 2 0 00-3.4 0z"/></svg>
-            <div><b>ChatGPT.com: 563 sessions, $2,530 revenue, 8 orders (Mar–Jun)</b><p>ChatGPT is already driving high-value referral traffic (AOV $316). This validates AI-search optimisation as a priority — optimise FAQ content and structured data for AI citations.</p></div>
+            <div><b>ChatGPT: 2,006 sessions, $9,344 revenue, 29 orders (Mar–Nov)</b><p>Up from 8 orders and $2,530 through June. Average order about $322, so these visitors buy. Perplexity and Gemini send a handful of sessions and no orders yet. FAQ content and structured data are the way to earn more AI citations.</p></div>
           </div>
         </div>
       </div>
@@ -692,7 +697,7 @@ footer .ft-row b{color:var(--text-soft);}
     <footer>
       <div class="ft-row">
         <span><b>Euro Auto Design</b> × Skill Bridge SEO — confidential client report</span>
-        <span>Data sources: SEMrush (Mar–Oct 2026 monthly; Sep–Oct read from the Semrush site on Nov 19), Google Search Console (Mar 1–Oct 31; Coverage Nov 16), Shopify (Mar–Jun confirmed, Jul–Oct pending), PageSpeed (Nov 19) · Sheikh, Skill Bridge</span>
+        <span>Data sources: SEMrush (Mar–Oct 2026 monthly; Sep–Oct read from the Semrush site on Nov 19), Google Search Console (Mar 1–Oct 31; Coverage Nov 16), Shopify (Mar 1–Nov 30, last non-direct click attribution), PageSpeed (Nov 19) · Sheikh, Skill Bridge</span>
         <span id="genDate"></span>
       </div>
     </footer>
@@ -829,17 +834,30 @@ const DATA = {
   },
   /* ── Shopify Revenue (Mar–Jun 2026, monthly confirmed) ─────────────────── */
   revenue:{
-    period:"Mar–Jun 2026 (confirmed) · Jul–Oct exports pending",
-    googleOrganic:{sessions:4345, sales:20894, orders:22, aov:950},
+    period:"Mar 1 – Nov 30, 2026 · last non-direct click",
+    googleOrganic:{sessions:12300, sales:37531, orders:53, aov:708, prevSales:13847, prevOrders:29, prevSessions:6194},
     channels:[
-      {name:"Google Paid",    sessions:57019,  sales:206686, orders:571, type:"paid"},
-      {name:"Direct",         sessions:128214, sales:32084,  orders:86,  type:"direct"},
-      {name:"Google Organic", sessions:4345,   sales:20894,  orders:22,  type:"organic"},
-      {name:"Facebook Paid",  sessions:8971,   sales:6851,   orders:28,  type:"paid"},
-      {name:"ChatGPT.com",    sessions:563,    sales:2530,   orders:8,   type:"referral"},
-      {name:"Klaviyo Email",  sessions:954,    sales:1714,   orders:10,  type:"email"}
+      {name:"Google Ads (paid)",          sessions:210464, sales:684910, orders:1735, type:"paid"},
+      {name:"Meta Ads",                   sessions:36804,  sales:42188,  orders:122,  type:"paid"},
+      {name:"Google Organic",             sessions:12300,  sales:37531,  orders:53,   type:"organic"},
+      {name:"Google Ads (unclassified)",  sessions:5111,   sales:34321,  orders:97,   type:"paid"},
+      {name:"Klaviyo Email",              sessions:3732,   sales:12783,  orders:27,   type:"email"},
+      {name:"Google (unclassified)",      sessions:1583,   sales:11017,  orders:29,   type:"unknown"},
+      {name:"ChatGPT (all sources)",      sessions:2006,   sales:9344,   orders:29,   type:"referral"},
+      {name:"Bing Organic",               sessions:538,    sales:5753,   orders:9,    type:"organic"}
     ],
-    totals:{sessions:212485, sales:315328, orders:864, aov:365}
+    totals:{sessions:null, sales:989838, orders:2471, aov:401},
+    monthly:[
+      {m:"Mar", orders:178, value:84342, refunded:9983},
+      {m:"Apr", orders:228, value:75180, refunded:6077},
+      {m:"May", orders:247, value:102474, refunded:10157},
+      {m:"Jun", orders:236, value:91675, refunded:6108},
+      {m:"Jul", orders:321, value:143935, refunded:9755},
+      {m:"Aug", orders:303, value:126868, refunded:10043},
+      {m:"Sep", orders:300, value:149597, refunded:9199},
+      {m:"Oct", orders:300, value:141605, refunded:4602},
+      {m:"Nov", orders:358, value:158164, refunded:11771}
+    ]
   },
   /* ── Competitors ──────────────────────────────────────────────────────── */
   competitors:[
@@ -1023,7 +1041,7 @@ const DATA = {
     {type:"opportunity", label:"Opportunity", text:"'bmw snake eyes' and 'snake eyes bmw' still rank at the top of the results and in SERP features but convert few impressions to clicks. Title and meta testing on that product page is the quickest click gain."},
     {type:"opportunity", label:"Opportunity", text:"The homepage PageSpeed run lists one Klaviyo popup image of about 1 MB, shown at 745px but uploaded at 3277px. Replacing it is the largest single image saving and likely helps the 15.8s lab LCP."},
     {type:"weakness", label:"Weakness", text:"Semrush now shows 4.9K backlinks and 2.8K referring domains, against 722 and 224 at the Sep 22 report. The cause is not confirmed, but it looks like spam links. The five outreach targets have still not replied."},
-    {type:"action", label:"Action", text:"Shopify revenue for July to October is missing. Google organic drove $20,894 (22 orders) in Mar–Jun; the exports are needed to see whether ranking changes affected sales."}
+    {type:"opportunity", label:"Opportunity", text:"Google organic brought $37,531 from 53 orders (Mar–Nov), up from $13,847 and 29 orders in the prior period, with sessions doubling to 12,300. Google Ads brought about $719K, so organic is under 4% of store revenue. Product and collection pages that rank are worth far more than their traffic suggests: organic orders average about $708."}
   ],
   recommendations:{
     quickWins:{window:"0–30 days", items:[
@@ -1042,7 +1060,7 @@ const DATA = {
       "Resolve the business address conflict (Orange County vs Sacramento) before any citation or directory work",
       "Expand S58 and carbon fibre content, which still earns clicks in GSC",
       "Cut page weight toward a lab score above 75 and re-test after each release",
-      "Supply Shopify July to October exports so organic revenue can be tied to ranking changes"
+      "Export Shopify sales by referrer month by month so organic revenue can be tied to ranking changes"
     ]}
   },
   dataQualityFlags:[
@@ -1053,7 +1071,7 @@ const DATA = {
   ],
   dataRoadmap:[
     {title:"GA4 — Landing Page Detail", note:"Bounce rate, engagement time, and session quality per page will populate once a GA4 landing page export is shared.", needs:"GA4 landing page export"},
-    {title:"Monthly Revenue Breakdown", note:"Mar–Jun revenue is confirmed. July to October Shopify exports are pending and will complete the revenue trend.", needs:"Shopify Jul–Oct exports"},
+    {title:"Monthly organic revenue", note:"Store orders and order value are monthly (Mar–Nov). The channel split, including Google organic, is one total for the whole period. A month-grouped marketing channels export fills this in.", needs:"Shopify marketing channels report grouped by month"},
     {title:"Competitor Keyword Gap", note:"Side-by-side keyword gap vs bimmertrend.com and yourcarbonsource.com (top competitors) will populate once a SEMrush Keyword Gap export is shared.", needs:"SEMrush Keyword Gap export"},
     {title:"Site Audit re-run", note:"The technical audit, AI-bot flags and crawl counts are still from the Jun 1 SEMrush Site Audit. A fresh audit will update them.", needs:"New SEMrush Site Audit overview"},
     {title:"Traffic Share % (Aug)", note:"The August SEMrush export did not include traffic share, so Aug shows a dash. Jun 15%, Jul 18%, Sep 7% and Oct 10% are from SEMrush.", needs:"SEMrush Compare Domains or Traffic Share %"},
@@ -1143,7 +1161,7 @@ function renderExec(){
     + `Search Console tells the same story: clicks eased from 922 in August to <b>825 in October</b> and impressions fell 24%. Index health improved: <b>1,068 pages indexed</b> and not-indexed pages down from 1,210 to <b>681</b>. `
     + `Real-user Core Web Vitals <b>pass</b>, and the mobile lab score recovered from 39 to <b>54</b>. The live Semrush view on Nov 18 shows traffic of 79, so November is weaker still. `
     + `Semrush backlinks have jumped to 4.9K, which needs checking for spam. The 5 outreach targets have not replied. `
-    + `Shopify revenue for July to October is not in this report yet; Google Organic drove <b>$20,894 across Mar–Jun</b>.`;
+    + `On Shopify, Google organic brought <b>$37,531 from 53 orders between March and November</b>, against $13,847 and 29 orders in the previous period, but Google Ads still carries about 73% of revenue.`;
   document.getElementById('execStats').innerHTML = `
     <div class="exec-stat"><b>168</b><span>Oct traffic (flat vs Sep)</span></div>
     <div class="exec-stat"><b>638</b><span>Keywords ranked, Oct (-7%)</span></div>
@@ -1493,10 +1511,10 @@ function renderRevenue(){
   const r = DATA.revenue;
   const go = r.googleOrganic;
   document.getElementById('revenueKpiGrid').innerHTML = `
-    <div class="card kpi-card"><div class="kpi-label">Google Organic Revenue</div><div class="kpi-value">$${fmt(Math.round(go.sales))}</div><div class="kpi-foot">${r.period}</div></div>
-    <div class="card kpi-card"><div class="kpi-label">Organic Orders</div><div class="kpi-value">${go.orders}</div><div class="kpi-foot">Google Organic channel</div></div>
-    <div class="card kpi-card"><div class="kpi-label">Organic AOV</div><div class="kpi-value">$${go.aov.toFixed(0)}</div><div class="kpi-foot">Avg. order value</div></div>
-    <div class="card kpi-card"><div class="kpi-label">Total Store Revenue</div><div class="kpi-value">$${(r.totals.sales/1000).toFixed(0)}K</div><div class="kpi-foot">${r.totals.orders} orders, AOV $${Math.round(r.totals.aov)}</div></div>`;
+    <div class="card kpi-card"><div class="kpi-label">Google Organic Revenue</div><div class="kpi-value">$${fmt(Math.round(go.sales))}</div><div class="kpi-foot">${r.period} · previous period $${fmt(go.prevSales)}</div></div>
+    <div class="card kpi-card"><div class="kpi-label">Organic Orders</div><div class="kpi-value">${go.orders}</div><div class="kpi-foot">Previous period ${go.prevOrders}</div></div>
+    <div class="card kpi-card"><div class="kpi-label">Organic AOV</div><div class="kpi-value">$${go.aov.toFixed(0)}</div><div class="kpi-foot">Sales ÷ orders</div></div>
+    <div class="card kpi-card"><div class="kpi-label">Total Store Revenue</div><div class="kpi-value">$${(r.totals.sales/1000).toFixed(0)}K</div><div class="kpi-foot">${fmt(r.totals.orders)} orders, AOV $${Math.round(r.totals.aov)}</div></div>`;
 
   const ctx = document.getElementById('revenueChart');
   if(charts.revenue) charts.revenue.destroy();
@@ -1513,8 +1531,22 @@ function renderRevenue(){
       scales:{x:{grid:{color:cssVar('--border')}}, y:{grid:{display:false}}}}
   });
 
+  const mc = document.getElementById('storeMonthlyChart');
+  if(mc && r.monthly){
+    if(charts.storeMonthly) charts.storeMonthly.destroy();
+    charts.storeMonthly = new Chart(mc,{
+      data:{labels:r.monthly.map(x=>x.m),
+        datasets:[
+          {type:'bar',label:'Order value ($)',data:r.monthly.map(x=>x.value),backgroundColor:cssVar('--gold-500')+'cc',yAxisID:'y',borderWidth:0},
+          {type:'line',label:'Orders',data:r.monthly.map(x=>x.orders),borderColor:cssVar('--blue-500'),backgroundColor:cssVar('--blue-500'),yAxisID:'y1',tension:.25}
+        ]},
+      options:{responsive:true,plugins:{legend:{position:'bottom'}},
+        scales:{x:{grid:{display:false}},y:{grid:{color:cssVar('--border')},ticks:{callback:v=>'$'+(v/1000)+'K'}},y1:{position:'right',grid:{display:false}}}}
+    });
+  }
+
   document.querySelector('#channelTable tbody').innerHTML = r.channels.map(c=>`
-    <tr><td>${c.name}</td><td class="num mono">${fmt(c.sessions)}</td>
+    <tr><td>${c.name}</td><td class="num mono">${c.sessions==null?'—':fmt(c.sessions)}</td>
     <td class="num mono">$${fmt(c.sales)}</td><td class="num mono">${c.orders||'—'}</td></tr>`).join('');
 }
 
