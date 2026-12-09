@@ -651,7 +651,12 @@ footer .ft-row b{color:var(--text-soft);}
       <div class="card chart-card" style="margin-bottom:16px;">
           <b style="font-family:var(--font-display);font-size:14px;">Store total sales by month, and the share referred by Google</b>
           <canvas id="storeMonthlyChart" height="90"></canvas>
-          <p style="font-size:12px;color:var(--muted,#6b7280);margin-top:8px;">Shopify sales report, 2,471 orders. Total sales after refunds and discounts, which adds up to the $990K store total. Green bars are orders that came from a Google referrer, paid and organic together (1,379 orders, $514K, 52% of sales). Organic alone cannot be separated month by month from this data.</p>
+          <p style="font-size:12px;color:var(--muted,#6b7280);margin-top:8px;">Shopify sales report, 2,471 orders. Total sales after refunds and discounts, which adds up to the $990K store total. Green bars are orders that came from a Google referrer, paid and organic together (1,379 orders, $514K, 52% of sales). Google organic alone is in the chart below.</p>
+        </div>
+      <div class="card chart-card" style="margin-bottom:16px;">
+          <b style="font-family:var(--font-display);font-size:14px;">Google organic sales and orders by month</b>
+          <canvas id="organicMonthlyChart" height="80"></canvas>
+          <p style="font-size:12px;color:var(--muted,#6b7280);margin-top:8px;">Shopify marketing channels, last-click attribution. March is an outlier: 5 orders worth $16.8K. June is negative because of a refund. Totals differ slightly from the period figures above, which use last non-direct click.</p>
         </div>
       <div class="grid two-col" style="margin-bottom:16px;">
         <div class="card chart-card">
@@ -848,15 +853,15 @@ const DATA = {
     ],
     totals:{sessions:null, sales:989838, orders:2471, aov:401},
     monthly:[
-      {m:"Mar", orders:178, value:76443, gOrders:100, gValue:48650},
-      {m:"Apr", orders:228, value:69173, gOrders:130, gValue:36575},
-      {m:"May", orders:247, value:93765, gOrders:134, gValue:50821},
-      {m:"Jun", orders:236, value:82743, gOrders:133, gValue:46297},
-      {m:"Jul", orders:321, value:136639, gOrders:179, gValue:60883},
-      {m:"Aug", orders:303, value:118945, gOrders:162, gValue:60471},
-      {m:"Sep", orders:300, value:131843, gOrders:165, gValue:56843},
-      {m:"Oct", orders:300, value:134687, gOrders:187, gValue:81176},
-      {m:"Nov", orders:358, value:145600, gOrders:189, gValue:71964}
+      {m:"Mar", orders:178, value:76443, gOrders:100, gValue:48650, oOrders:5, oValue:16814},
+      {m:"Apr", orders:228, value:69173, gOrders:130, gValue:36575, oOrders:3, oValue:1262},
+      {m:"May", orders:247, value:93765, gOrders:134, gValue:50821, oOrders:5, oValue:2037},
+      {m:"Jun", orders:236, value:82743, gOrders:133, gValue:46297, oOrders:5, oValue:-460},
+      {m:"Jul", orders:321, value:136639, gOrders:179, gValue:60883, oOrders:5, oValue:1691},
+      {m:"Aug", orders:303, value:118945, gOrders:162, gValue:60471, oOrders:3, oValue:3108},
+      {m:"Sep", orders:300, value:131843, gOrders:165, gValue:56843, oOrders:3, oValue:2050},
+      {m:"Oct", orders:300, value:134687, gOrders:187, gValue:81176, oOrders:2, oValue:2570},
+      {m:"Nov", orders:358, value:145600, gOrders:189, gValue:71964, oOrders:12, oValue:3334}
     ]
   },
   /* ── Competitors ──────────────────────────────────────────────────────── */
@@ -1041,7 +1046,8 @@ const DATA = {
     {type:"opportunity", label:"Opportunity", text:"'bmw snake eyes' and 'snake eyes bmw' still rank at the top of the results and in SERP features but convert few impressions to clicks. Title and meta testing on that product page is the quickest click gain."},
     {type:"opportunity", label:"Opportunity", text:"The homepage PageSpeed run lists one Klaviyo popup image of about 1 MB, shown at 745px but uploaded at 3277px. Replacing it is the largest single image saving and likely helps the 15.8s lab LCP."},
     {type:"weakness", label:"Weakness", text:"Semrush now shows 4.9K backlinks and 2.8K referring domains, against 722 and 224 at the Sep 22 report. The cause is not confirmed, but it looks like spam links. The five outreach targets have still not replied."},
-    {type:"strength", label:"Strength", text:"Orders from a Google referrer rose from 100 in March to 189 in November, and sales from $49K to $72K (peak $81K in October). Paid and organic are mixed in that figure, so it does not prove organic growth, but sales have not followed the August to October dip in Semrush traffic."},
+    {type:"strength", label:"Strength", text:"Orders from a Google referrer rose from 100 in March to 189 in November, and sales from $49K to $72K (peak $81K in October). Paid and organic are mixed in that figure, so it does not prove organic growth, but total sales have not followed the August to October dip in Semrush traffic."},
+    {type:"weakness", label:"Weakness", text:"Google organic revenue is small and uneven. March was $16.8K from 5 orders. From April to November it ran between about $1.3K and $3.3K a month (June was negative after a refund), with 2 to 5 orders most months. November was the best month for orders, with 12, even though Semrush traffic fell."},
     {type:"opportunity", label:"Opportunity", text:"Google organic brought $37,531 from 53 orders (Mar–Nov), up from $13,847 and 29 orders in the prior period, with sessions doubling to 12,300. Google Ads brought about $719K, so organic is under 4% of store revenue. Product and collection pages that rank are worth far more than their traffic suggests: organic orders average about $708."}
   ],
   recommendations:{
@@ -1061,7 +1067,7 @@ const DATA = {
       "Resolve the business address conflict (Orange County vs Sacramento) before any citation or directory work",
       "Expand S58 and carbon fibre content, which still earns clicks in GSC",
       "Cut page weight toward a lab score above 75 and re-test after each release",
-      "Pull GA4 organic search revenue by month so organic sales can be tied to ranking changes"
+      "Keep exporting Shopify marketing channels by month so organic orders can be tied to ranking changes"
     ]}
   },
   dataQualityFlags:[
@@ -1072,8 +1078,7 @@ const DATA = {
   ],
   dataRoadmap:[
     {title:"GA4 — Landing Page Detail", note:"Bounce rate, engagement time, and session quality per page will populate once a GA4 landing page export is shared.", needs:"GA4 landing page export"},
-    {title:"Monthly organic revenue", note:"Google-referred orders and sales are now monthly (Mar–Nov) but include paid clicks. Google organic on its own is one total for the whole period. GA4 organic search by month would split it.", needs:"GA4 organic search sessions and revenue by month"},
-    {title:"Competitor Keyword Gap", note:"Side-by-side keyword gap vs bimmertrend.com and yourcarbonsource.com (top competitors) will populate once a SEMrush Keyword Gap export is shared.", needs:"SEMrush Keyword Gap export"},
+        {title:"Competitor Keyword Gap", note:"Side-by-side keyword gap vs bimmertrend.com and yourcarbonsource.com (top competitors) will populate once a SEMrush Keyword Gap export is shared.", needs:"SEMrush Keyword Gap export"},
     {title:"Site Audit re-run", note:"The technical audit, AI-bot flags and crawl counts are still from the Jun 1 SEMrush Site Audit. A fresh audit will update them.", needs:"New SEMrush Site Audit overview"},
     {title:"Traffic Share % (Aug)", note:"The August SEMrush export did not include traffic share, so Aug shows a dash. Jun 15%, Jul 18%, Sep 7% and Oct 10% are from SEMrush.", needs:"SEMrush Compare Domains or Traffic Share %"},
     {title:"Backlink Growth Trend", note:"Month-by-month referring domain growth chart will populate once SEMrush Backlink Analytics historical export is provided.", needs:"SEMrush Backlink Analytics export"},
@@ -1544,6 +1549,20 @@ function renderRevenue(){
         ]},
       options:{responsive:true,plugins:{legend:{position:'bottom'}},
         scales:{x:{grid:{display:false}},y:{grid:{color:cssVar('--border')},ticks:{callback:v=>'$'+(v/1000)+'K'}},y1:{position:'right',grid:{display:false}}}}
+    });
+  }
+
+  const oc = document.getElementById('organicMonthlyChart');
+  if(oc && r.monthly){
+    if(charts.organicMonthly) charts.organicMonthly.destroy();
+    charts.organicMonthly = new Chart(oc,{
+      data:{labels:r.monthly.map(x=>x.m),
+        datasets:[
+          {type:'bar',label:'Organic sales ($)',data:r.monthly.map(x=>x.oValue),backgroundColor:cssVar('--green-500')+'cc',yAxisID:'y',borderWidth:0},
+          {type:'line',label:'Organic orders',data:r.monthly.map(x=>x.oOrders),borderColor:cssVar('--gold-500'),backgroundColor:cssVar('--gold-500'),yAxisID:'y1',tension:.25}
+        ]},
+      options:{responsive:true,plugins:{legend:{position:'bottom'}},
+        scales:{x:{grid:{display:false}},y:{grid:{color:cssVar('--border')},ticks:{callback:v=>'$'+(Math.abs(v)>=1000?(v/1000)+'K':v)}},y1:{position:'right',grid:{display:false},beginAtZero:true}}}
     });
   }
 
